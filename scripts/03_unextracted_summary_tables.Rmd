@@ -1,0 +1,139 @@
+---
+title: "03_unextracted_summary_tables"
+date: "`r Sys.Date()`"
+output:
+  html_document:
+    toc: yes
+    toc_depth: 3
+    toc_float: true
+    self_contained: TRUE
+    df_print: paged
+editor_options: 
+  markdown: 
+    wrap: sentence
+  chunk_output_type: inline
+---
+
+```{r loading libraries, include=FALSE}
+library(lubridate)
+library(dplyr)
+library(knitr)
+library(flextable)
+library(officer)
+
+opts_knit$set(global.par = TRUE)
+
+
+```
+
+```{r reading in data, include = FALSE}
+#disable scientific notation
+options(scipen=999)
+
+#read in updated geneticds data from arcgis with regional column
+genetics_region.df <- read.csv("../data/unextracted_region.csv")
+
+```
+
+```{r, creating summary tables, include = FALSE}
+#fix incorrect sex and age
+genetics_region.df$age <- if_else(genetics_region.df$age == "adult ", "adult",genetics_region.df$age)
+
+#format date and year columns
+genetics_region.df$Date <- as.Date(genetics_region.df$Date, format = "%Y-%m-%d")
+genetics_region.df$Year<-year(genetics_region.df$Date)
+
+#add a season column 
+#define a function to identify the breeding season
+season<-function(x){ifelse(
+  x[['Date']] >= ymd(paste0(x[['Year']],"-01-01")) & 
+    x[['Date']] <= ymd(paste0(x[['Year']],"-10-14")),
+  paste(as.numeric(x[['Year']])-1,"-",x[['Year']],sep=""), 
+  paste(x[['Year']],"-",as.numeric(x[['Year']])+1,sep=""))
+}
+
+#apply the function
+genetics_region.df$season <- apply(genetics_region.df, 1, season)
+
+#arrange df by season
+genetics_region.df <- genetics_region.df %>% 
+  dplyr::arrange(season)
+
+#remove blank designation
+genetics_region.df <- genetics_region.df %>% dplyr::filter(Designation != "")
+
+#create summary stats by region
+region_summary <- genetics_region.df %>% 
+  group_by(Designation) %>% 
+  dplyr::summarise(Total = n(),
+                   Male = sum(Sex == "male",na.rm=T),
+                   Female = sum(Sex == "female",na.rm=T),
+                   Adults = sum(age == "adult",na.rm=T),
+                   Juveniles = sum(age == "juvenile",na.rm=T),
+                   Hatchlings = sum(age == "hatchling",na.rm=T),
+                   Labyrinths = sum(labyrinth == "TRUE"))
+
+
+#create a row for totals
+region_summary <- region_summary %>% 
+  bind_rows(summarise(., across(where(is.numeric), sum), across(where(is.character), ~'Total')))
+
+#rearrange df 
+region_summary <- region_summary %>%
+  arrange(match(Designation, c("West","Central","East")))
+
+
+#create summary stats by season
+season_summary <- genetics_region.df %>% 
+  group_by(season) %>% 
+    dplyr::summarise(
+                   West = sum(Designation == "West"),
+                   East = sum(Designation == "East"),
+                   Central = sum(Designation == "Central"),
+                   Total = n(),
+                   Male = sum(Sex == "male",na.rm=T),
+                   Female = sum(Sex == "female",na.rm=T),
+                   Adults = sum(age == "adult",na.rm=T),
+                   Juveniles = sum(age == "juvenile",na.rm=T),
+                   Hatchlings = sum(age == "hatchling",na.rm=T),
+                   Labyrinths = sum(labyrinth == "TRUE"))
+
+
+#create a row for totals
+season_summary <- season_summary %>% 
+  bind_rows(summarise(., across(where(is.numeric), sum), across(where(is.character), ~'Total')))
+
+
+```
+
+
+<br>
+
+```{r, creating region flex tables, echo = FALSE, warning = FALSE, message = FALSE}
+ft1 <- flextable(region_summary)
+ft1 <- set_caption(ft1,
+       caption = as_paragraph(
+       as_chunk(
+       "Python Removals by Region",
+       props = fp_text_default(font.size = 20, font.family = "Arial"))))
+save_as_image(ft1, path = "../images/regional_stats_unextracted.png")
+
+ft1
+```
+
+```{r, creating season flex tables, echo = FALSE, warning = FALSE, message = FALSE}
+ft2 <- flextable(season_summary)
+ft2 <- set_caption(ft2,
+       caption = as_paragraph(
+       as_chunk(
+       "Python Removals by Year and Region",
+       props = fp_text_default(font.size = 20, font.family = "Arial"))))
+
+ft2 = bg(ft2,j = c(2,5),
+          bg=c("lightgrey","darkgrey"))
+ft2 = bg(ft2,i = 13,
+          bg="darkgrey")
+save_as_image(ft2, path = "../images/yearly_stats_unextracted.png")
+
+ft2
+```

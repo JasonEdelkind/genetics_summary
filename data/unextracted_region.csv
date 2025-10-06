@@ -1,0 +1,577 @@
+﻿OBJECTID,Join_Count,TARGET_FID,ID,Date,Month,Year,Sex,ant_tray_ID,ant_tray_cell,ant_tray_description,pos_tray_ID,pos_tray_cell,pos_tray_description,liver_tray_ID,liver_tray_cell,liver_tray_description,pos2_tray_ID,pos2_tray_cell,pos2_tray_description,ant2_tray_ID,ant2_tray_cell,ant2_tray_description,liver2_tray_ID,liver2_tray_cell,liver2_tray_description,Necropsy_date,age,TotL_cm_,SVL,Easting,Northing,General_Location,Extraction_Code,Inventory_Notes,labyrinth,Easting2,Northing2,Designation
+1,1,1,BP01-08AUG25,2025-08-08,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,169,149,439476,2881339,E. Sentel,,,T,439476,2881339,West
+2,1,2,BP02-30JUL25,2025-07-30,,NA,female,,,,,,,,,,,,,,,,,,,,adult,249,216,452715,2869439,Tamiami Trail,,,T,452715,2869439,West
+3,1,3,BP09-19FEB25,2025-02-19,,NA,male,,,,,,,,,,,,,,,,,,,,adult,251,218,448906,2867763,Port of the Isles,,,T,448906,2867763,West
+4,1,4,BP03-21JAN22,2022-01-21,,NA,male,,,,,,,,,,,,,,,,,,,,adult,294,253,433750,2889895,Willow Run Quarry / Belle Meade,,,F,433750,2889895,West
+5,1,5,BP01-27FEB16,2016-02-27,,NA,female,,,,,,,,,,,,,,,,,,,,adult,422,371,428501,2878037,Shell Island Rd ,,,F,428501,2878037,West
+6,1,6,BP03-28Oct21,2021-10-28,,NA,male,,,,,,,,,,,,,,,,,,,,adult,331,294,437000,2881401,W. Sentel,,,F,437000,2881401,West
+7,1,7,BP01-01SEP18,2018-09-01,,NA,female,,,,,,,,,,,,,,,,,,,,adult,323,284,436324,2878711,Trinity Pl,,,F,436324,2878711,West
+8,1,8,BP01-18APR14,2014-04-18,,NA,female,,,,,,,,,,,,,,,,,,,,adult,427,376,435556,2876285,Auto Ranch Rd,,,F,435556,2876285,West
+9,1,9,BP01-21JAN22,2022-01-21,,NA,male,,,,,,,,,,,,,,,,,,,,adult,340,292,447640,2883725,"Faka Union Canal, 92 Ave",,,F,447640,2883725,West
+10,1,10,BP03-10MAR21,2021-03-10,,NA,male,,,,,,,,,,,,,,,,,,,,adult,323,281,442047,2874932,"Collier Seminole State Park, N of Tamiami Trail",,,F,442047,2874932,West
+11,1,11,BP01-09FEB17,2017-02-09,,NA,male,,,,,,,,,,,,,,,,,,,,adult,320,275,428128,2878087,Shell Island Rd,,,F,428128,2878087,West
+12,1,12,BP01-12MAR20,2020-03-12,,NA,male,,,,,,,,,,,,,,,,,,,,adult,266,231,436851,2881301,W. Sentel,,,F,436851,2881301,West
+13,1,13,BP01-06DEC21,2021-12-06,,NA,male,,,,,,,,,,,,,,,,,,,,adult,292,256,427500,2890249,Cope Ln,,,F,427500,2890249,West
+14,1,14,BP01-21JAN18,2018-01-21,,NA,male,,,,,,,,,,,,,,,,,,,,adult,311,270,430093,2878093,Fiddler's Creek,,,F,430093,2878093,West
+15,1,15,BP01-26NOV19,2019-11-26,,NA,male,,,,,,,,,,,,,,,,,,,,adult,252,216,434505.51,2877308.67,"Fiddler's Agricultural, S line",,,F,434506,2877309,West
+16,1,16,BP01-01JUL25,2025-07-01,,NA,male,,,,,,,,,,,,,,,,,,,,adult,265,229,435328,2891283,Belle Meade,,,F,435328,2891283,West
+17,1,17,BP01-12DEC19,2019-12-12,,NA,male,,,,,,,,,,,,,,,,,,,,adult,269,232,435624,2877025,Eagle Island,,,F,435624,2877025,West
+18,1,18,BP01-12MAR20,2020-03-12,,NA,male,,,,,,,,,,,,,,,,,,,,adult,266,231,436851,2881301,W. Sentel,,,F,436851,2881301,West
+19,1,19,BP03-05JAN17,2017-01-05,,NA,male,,,,,,,,,,,,,,,,,,,,adult,309,270,428616,2881358,N of Henderson Creek,,,F,428616,2881358,West
+20,1,20,BP03-10FEB21,2021-02-10,,NA,male,,,,,,,,,,,,,,,,,,,,adult,352,310,449221,2874434,Faka Union Canal,,,F,449221,2874434,West
+21,1,21,BP01-28DEC18,2018-12-28,,NA,female,,,,,,,,,,,,,,,,,,,,adult,295,261,425486,2883788,W of Treviso Bay,,,F,425486,2883788,West
+22,1,22,BP02-15FEB23,2023-02-15,,NA,male,,,,,,,,,,,,,,,,,,,,adult,311,270,447763,2880233,Faka Union Canal; 108 Ave ,,,F,447763,2880233,West
+23,1,23,BP01-23NOV18,2018-11-23,,NA,male,,,,,,,,,,,,,,,,,,,,adult,273,242,437859,2876441,41 South,,,F,437859,2876441,West
+24,1,24,BP01-07DEC19,2019-12-07,,NA,female,,,,,,,,,,,,,,,,,,,,adult,480,426,437444,2882339,Rouge River Farms,,,F,437444,2882339,West
+25,1,25,BP01-07DEC19,2019-12-07,,NA,female,,,,,,,,,,,,,,,,,,,,adult,480,426,437444,2882339,Rouge River Farms,,,F,437444,2882339,West
+26,1,26,BP04-08MAR16,2016-03-08,,NA,male,,,,,,,,,,,,,,,,,,,,adult,284,248,424631,2886253,Isles of Collier Reserve,,,F,424631,2886253,West
+27,1,27,BP01-29NOV18,2018-11-29,,NA,male,,,,,,,,,,,,,,,,,,,,adult,264,228,434248,2877005,RIBS,,,F,434248,2877005,West
+28,1,28,BP01-24DEC19,2019-12-24,,NA,male,,,,,,,,,,,,,,,,,,,,adult,265,232,437716.51,2882888.18,Rouge River Farms,,,F,437717,2882888,West
+29,1,29,BP01-09MAR16,2016-03-09,,NA,male,,,,,,,,,,,,,,,,,,,,adult,321,279,428779,2878158,Shell Island Rd ,,,F,428779,2878158,West
+30,1,30,BP03-08FEB23,2023-02-08,,NA,male,,,,,,,,,,,,,,,,,,,,adult,257,222,444429,2881918,Miller Canal and Stewart Blvd,,,F,444429,2881918,West
+31,1,31,BP01-15SEP16,2016-09-15,,NA,male,,,,,,,,,,,,,,,,,,,,adult,267,232,439480,2877268,New Land,,,F,439480,2877268,West
+32,1,32,BP01-09JUL15,2015-07-09,,NA,male,,,,,,,,,,,,,,,,,,,,adult,329,286,435896,2880760,Laredo Street,,,F,435896,2880760,West
+33,1,33,E29-BP03-04MAR25,2025-03-04,,NA,male,,,,,,,,,,,,,,,,,,,,adult,240,211,468940,2870194,Wagon Wheel Rd,,,F,468940,2870194,Central
+34,1,34,BP01-15DEC20,2020-12-15,DEC,2020,male,,,,H,C8,"orange bottom tray, 100 spaces",,,,,,,,,,,,,,juvenile,128,111,419813,2887294,Gordon Dr,,,F,419813,2887294,West
+35,1,35,BP01-26JUN25,2025-06-26,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,148,131,420062,2886015,Keewaydin Island,,,F,420062,2886015,West
+36,1,36,BP02-08JUL24,2024-07-08,JUL,2024,female,CSWF Python Genetics: Anterior 2024,G5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,G8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,G5,"clear bottom tray, 100 spaces",,,,,,,,,,2024-07-11 00:00:00,adult,240,210,420214,2888682,Port Royal -- Treasure Ln,,,F,420214,2888682,West
+37,1,37,BP01-03APR24,2024-04-03,APR,2024,female,CSWF Python Genetics: Anterior 2024,E8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,E8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,E8,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-09 00:00:00,adult,252,223,420539,2888264,Port Royal -- Rum Row,,,F,420539,2888264,West
+38,1,38,BP03-21NOV14,2014-11-21,NOV,2014,male,CSWF Python Genetics: Tissue 2012-2015,E4,"clear bottom tray, 50 spaces",,,,,,,,,,,,,,,,2015-04-09 00:00:00,adult,247,215,421658,2894590,Gordon River Greenway,,ant1 sample is a rib,F,421658,2894590,West
+39,1,39,BP01-05FEB25,2025-02-05,,NA,female,,,,,,,,,,,,,,,,,,,,adult,329,291,421720,2883796,Keewaydin Island,,,F,421720,2883796,West
+40,1,40,BP01-14FEB25,2025-02-14,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,206,180,422356,2887687,Naples Botanical Gardens,,,F,422356,2887687,West
+41,1,41,BP01-24JUL25,2025-07-24,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,71.9,63,422402,2880219,Keewaydin Island,,,F,422402,2880219,West
+42,1,42,BP01-11JUL25,2025-07-11,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,66,57.5,422405,2880153,Keewaydin Island,,,F,422405,2880153,West
+43,1,43,BP01-24JUN25,2025-06-24,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,162,143,422686,2887808,Naples Botanical Gardens,,,F,422686,2887808,West
+44,1,44,BP01-15NOV24,2024-11-15,NOV,2024,male,CSWF Python Genetics: Anterior 2024,I4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,J8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,I4,"clear bottom tray, 100 spaces",,,,,,,,,,2024-11-22 00:00:00,adult ,299,259,422694,2886860,Isles of Collier â€” Santo Domingo Dr,,,F,422694,2886860,West
+45,1,45,BP01-06FEB25,2025-02-06,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,214,186,422833,2887499,Naples Botanical Gardens,,,F,422833,2887499,West
+46,1,46,BP02-16DEC24,2024-12-16,,NA,male,,,,,,,,,,,,,,,,,,,,adult,287,250,422883,2887627,Naples Botanical Gardens,,,F,422883,2887627,West
+47,1,47,BP01-21OCT24,2024-10-21,OCT,2024,female,CSWF Python Genetics: Anterior 2024,H9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,J3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,H9,"clear bottom tray, 100 spaces",,,,,,,,,,2024-03-28 00:00:00,adult,401,354,422892,2886827,Isles of Collier - Santo Domingo Dr,,,F,422892,2886827,West
+48,1,48,BP01-22JUL24,2024-07-22,JUL,2024,male,,,,CSWF Python Genetics: Posterior 2024,H1,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,80,69.5,422925,2887764,Naples Botanical Gardens,,,F,422925,2887764,West
+49,1,49,BP01-12JUL25,2025-07-12,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,79.8,69.6,423588,2877142,Keewaydin Island,,,F,423588,2877142,West
+50,1,50,BP03-03FEB25,2025-02-03,,NA,male,,,,,,,,,,,,,,,,,,,,adult,252,246,423817,2887393,Isles of Collier,,,F,423817,2887393,West
+51,1,51,BP01-13NOV24,2024-11-13,NOV,2024,female,CSWF Python Genetics: Anterior 2024,I3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,J7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,I3,"clear bottom tray, 100 spaces",,,,,,,,,,2024-11-20 00:00:00,adult ,290,253,423830,2887400,Isles of Collier,,,F,423830,2887400,West
+52,1,52,BP01-21MAY24,2024-05-21,MAY,2024,female,CSWF Python Genetics: Anterior 2024,F10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,F10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,F10,"clear bottom tray, 100 spaces",,,,,,,,,,2024-08-20 00:00:00,juvenile,137,121,423832,2886821,Isles of Collier,,,F,423832,2886821,West
+53,1,53,BP01-18FEB25,2025-02-18,,NA,female,,,,,,,,,,,,,,,,,,,,adult,423,370,423890,2884622,Isles of Collier,,,F,423890,2884622,West
+54,1,54,BP03-18FEB25,2025-02-18,,NA,male,,,,,,,,,,,,,,,,,,,,adult,313,272,423890,2884622,Isles of Collier,,,F,423890,2884622,West
+55,1,55,BP04-18FEB25,2025-02-18,,NA,male,,,,,,,,,,,,,,,,,,,,adult,249,220,423890,2884622,Isles of Collier,,,F,423890,2884622,West
+56,1,56,BP05-18FEB25,2025-02-18,,NA,male,,,,,,,,,,,,,,,,,,,,adult,227,196,423890,2884622,Isles of Collier,,,F,423890,2884622,West
+57,1,57,BP01-19DEC16,2016-12-19,DEC,2016,female,,,,CSWF Python Genetics: Liver and Tissue: 2016-2021,F8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver and Tissue: 2016-2021,F7,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,A2,"clear bottom tray, 100 spaces",2017-04-14 00:00:00,adult,428,372,424291,2885204,Isles of Collier Reserve,,,F,424291,2885204,West
+58,1,58,BP01-08MAR24,2024-03-08,MAR,2024,female,CSWF Python Genetics: Anterior 2024,D10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,D10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,D10,"clear bottom tray, 100 spaces",,,,,,,,,,2024-04-15 00:00:00,adult,382,339,424440,2882801,Sand Hill; Rookery Bay,,,F,424440,2882801,West
+59,1,59,BP01-22JAN25,2025-01-22,,NA,male,,,,,,,,,,,,,,,,,,,,adult,215,186,424498,2886159,Isles of Collier,,,F,424498,2886159,West
+60,1,60,BP01-05AUG25,2025-08-05,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,82,72,424609,2885532,Isles of Collier Reserve,,,F,424609,2885532,West
+61,1,61,BP01-15DEC24,2024-12-15,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,144,127,424858,2887103,Isles of Collier,,,F,424858,2887103,West
+62,1,62,BP01-26FEB25,2025-02-26,,NA,female,,,,,,,,,,,,,,,,,,,,adult,440,390,424999,2885781,Isles of Collier,,,F,424999,2885781,West
+63,1,63,BP02-26FEB25,2025-02-26,,NA,male,,,,,,,,,,,,,,,,,,,,adult,249,215,424999,2885781,Isles of Collier,,,F,424999,2885781,West
+64,1,64,BP02-15JUL24,2024-07-15,JUL,2024,male,,,,CSWF Python Genetics: Posterior 2024,G10,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,65.2,57.1,425212,2885330,Treviso Bay,,,F,425212,2885330,West
+65,1,65,BP01-08NOV24,2024-11-08,NOV,2024,male,CSWF Python Genetics: Anterior 2024,I1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,J5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,I1,"clear bottom tray, 100 spaces",,,,,,,,,,2024-11-20 00:00:00,adult,252,216,425228,2887144,Isles of Collier,,,F,425228,2887144,West
+66,1,66,BP02-13FEB25,2025-02-13,,NA,male,,,,,,,,,,,,,,,,,,,,adult,271,241,425231,2883116,W of Treviso Bay,,,F,425231,2883116,West
+67,1,67,BP03-13FEB25,2025-02-13,,NA,male,,,,,,,,,,,,,,,,,,,,adult,317,278,425231,2883116,W of Treviso Bay,,,F,425231,2883116,West
+68,1,68,BP04-13FEB25,2025-02-13,,NA,male,,,,,,,,,,,,,,,,,,,,adult,364,319,425231,2883116,W of Treviso Bay,,,F,425231,2883116,West
+69,1,69,BP01-13FEB25,2025-02-13,,NA,female,,,,,,,,,,,,,,,,,,,,adult,472,422,425231,2883116,W of Treviso Bay,,,F,425231,2883116,West
+70,1,70,BP01-14DEC24,2024-12-14,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,116.3,101.2,425346,2869896,Marco Island,,,F,425346,2869896,West
+71,1,71,BP01-20SEP24,2024-09-20,SEP,2024,male,,,,CSWF Python Genetics: Posterior 2024,I6,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,71,61.8,425844,2872476,Marco  Island - Hideaway Beach,,,F,425844,2872476,West
+72,1,72,BP01-08JUL24,2024-07-08,JUL,2024,female,CSWF Python Genetics: Anterior 2024,G4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,G7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,G4,"clear bottom tray, 100 spaces",,,,,,,,,,2024-10-04 00:00:00,adult,355,317,426202,2883964,Treviso Bay,,,F,426202,2883964,West
+73,1,73,BP01-11APR25,2025-04-11,,NA,female,,,,,,,,,,,,,,,,,,,,adult,373,330,426300,2883435,Treviso Bay,,,F,426300,2883435,West
+74,1,74,BP01-06AUG24,2024-08-06,AUG,2024,female,CSWF Python Genetics: Anterior 2024,G6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,H4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,G6,"clear bottom tray, 100 spaces",,,,,,,,,,2024-08-20 00:00:00,juvenile,187,165,426727,2883623,Treviso Bay,,,F,426727,2883623,West
+75,1,75,BP01-02OCT24,2024-10-02,OCT,2024,female,,,,CSWF Python Genetics: Posterior 2024,J1,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,115,103,426970,2866786,Marco Island - South Beach,,,F,426970,2866786,West
+76,1,76,BP02-27FEB24,2024-02-27,FEB,2024,male,CSWF Python Genetics: Anterior 2024,D5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,D5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,D5,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-22 00:00:00,adult,345,305,427002,2882602,N of Henderson Creek,,,F,427002,2882602,West
+77,1,77,BP03-27FEB24,2024-02-27,FEB,2024,female,CSWF Python Genetics: Anterior 2024,D6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,D6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,D6,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-31 00:00:00,adult,342,310,427002,2882602,N of Henderson Creek,,,F,427002,2882602,West
+78,1,78,BP02-04AUG25,2025-08-04,,NA,female,,,,,,,,,,,,,,,,,,,,adult,250,219,427030,2883519,Treviso Bay,,,F,427030,2883519,West
+79,1,79,BP01-01FEB24,2024-02-01,FEB,2024,female,CSWF Python Genetics: Anterior 2024,B6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,B6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,B6,"clear bottom tray, 100 spaces",,,,,,,,,,2024-07-15 00:00:00,adult,356,316,427069,2882653,N of Henderson Creek,,,F,427069,2882653,West
+80,1,80,BP01-09SEP24,2024-09-09,SEP,2024,male,CSWF Python Genetics: Anterior 2024,H1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,I1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,H1,"clear bottom tray, 100 spaces",,,,,,,,,,2024-09-13 00:00:00,adult,206,180,427134,2873239,Isles of Capri,,,F,427134,2873239,West
+81,1,81,BP01-31JAN25,2025-01-31,,NA,male,,,,,,,,,,,,,,,,,,,,adult,237,207,427243,2882142,N of Henderson Creek,,,F,427243,2882142,West
+82,1,82,BP02-31JAN25,2025-01-31,,NA,female,,,,,,,,,,,,,,,,,,,,adult,280,248,427244,2882142,N of Henderson Creek,,,F,427244,2882142,West
+83,1,83,BP01-21DEC17,2017-12-21,DEC,2017,female,,,,NA,NA,NA,CSWF Genetics: 2017-2018 Liver and Tissue,I7,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"C5, C6","clear bottom tray, 100 spaces",2018-01-05 00:00:00,adult,428,373,427361,2882832,Griffin Rd,,,F,427361,2882832,West
+84,1,84,BP01-31JAN17,2017-01-31,JAN,2017,female,,,,,,,CSWF Genetics: 2017-2018 Liver and Tissue,C1,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"A3, A4, A5","clear bottom tray, 100 spaces",2017-05-30 00:00:00,adult,443,394,427466,2881303,N of Henderson Creek,,,F,427466,2881303,West
+85,1,85,BP01-16MAR25,2025-03-16,,NA,male,,,,,,,,,,,,,,,,,,,,adult,368,324,428006,2883714,Hitching Post,,,F,428006,2883714,West
+86,1,86,BP01-15JAN18,2018-01-15,JAN,2018,female,,,,NA,NA,NA,CSWF Genetics: 2017-2018 Liver and Tissue,J3,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"D1, D2, D3","clear bottom tray, 100 spaces",2018-01-19 00:00:00,adult,410,362,428215,2882899,Price Rd,,,F,428215,2882899,West
+87,1,87,BP01-05JUL18,2018-07-05,JUL,2018,N/A,,,,D,22,,NA,NA,NA,,,,CON 1,22,"white bottom tray, 81 spaces",,,,NA,juvenile,183,160,428304,2882742,Griffin Rd,,,F,428304,2882742,West
+88,1,88,BP01-27FEB24,2024-02-27,FEB,2024,female,CSWF Python Genetics: Anterior 2024,D4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,D4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,D4,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-22 00:00:00,adult,333,291,428475,2877956,Shell Island Rd,,,F,428475,2877956,West
+89,1,89,BP01-04AUG25,2025-08-04,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,71.5,63,428548,2878872,Shell Island Rd,,,F,428548,2878872,West
+90,1,90,BP01-18FEB18,2018-02-18,FEB,2018,male,,,,NA,NA,NA,CSWF Genetics: 2018 Liver and Tissue,B1,"clear bottom tray, 50 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,F3,"clear bottom tray, 100 spaces",2018-02-23 00:00:00,adult,245,211,428553,2877847,Shell Island Rd,,,F,428553,2877847,West
+91,1,91,BP01-16DEC24,2024-12-16,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,218,188,428677,2885497,Lely Resort,,,F,428677,2885497,West
+92,1,92,BP01-19NOV24,2024-11-19,NOV,2024,male,CSWF Python Genetics: Anterior 2024,I5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,J9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,I5,"clear bottom tray, 100 spaces",,,,,,,,,,2025-01-24 00:00:00,adult,214,188,428704,2878625,Shell Island Rd,,,F,428704,2878625,West
+93,1,93,BP01-03FEB25,2025-02-03,,NA,female,,,,,,,,,,,,,,,,,,,,adult,364,323,428719,2877198,Shell Island Rd,,,F,428719,2877198,West
+94,1,94,BP01-18APR24,2024-04-18,APR,2024,female,CSWF Python Genetics: Anterior 2024,F2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,F2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,F2,"clear bottom tray, 100 spaces",,,,,,,,,,2024-07-11 00:00:00,adult,333,292,428800,2878421,Shell Island Rd,,,F,428800,2878421,West
+95,1,95,BP02-03APR24,2024-04-03,APR,2024,female,CSWF Python Genetics: Anterior 2024,E9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,E9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,E9,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-15 00:00:00,juvenile,215,188,428828,2884466,Eagle Lakes Community Park,,,F,428828,2884466,West
+96,1,96,BP01-20APR17,2017-04-20,APR,2017,female,,,,NA,NA,NA,CSWF Genetics: 2017-2018 Liver and Tissue,E4,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,A10,"clear bottom tray, 100 spaces",2017-04-28 00:00:00,adult,433,386,428832,2878214,Shell Island Rd,,,F,428832,2878214,West
+97,1,97,BP02-03FEB25,2025-02-03,,NA,female,,,,,,,,,,,,,,,,,,,,adult,500,445,428838,2877603,Shell Island Rd,,,F,428838,2877603,West
+98,1,98,BP03-08JAN25,2025-01-08,,NA,male,,,,,,,,,,,,,,,,,,,,adult,246,215,428840,2884566,Eagle Lakes Community Park,,,F,428840,2884566,West
+99,1,99,BP03-08JUL24,2024-07-08,JUL,2024,female,,,,CSWF Python Genetics: Posterior 2024,G9,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,63,55,428864,2878201,Shell Island Rd,,,F,428864,2878201,West
+100,1,100,BP01-01MAR24,2024-03-01,MAR,2024,male,CSWF Python Genetics: Anterior 2024,D7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,D7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,D7,"clear bottom tray, 100 spaces",,,,,,,,,,2024-03-14 00:00:00,adult,332,286,429024,2888857,Polly Ave,,,F,429024,2888857,West
+101,1,101,BP01-05FEB18,2018-02-05,FEB,2018,female,,,,NA,NA,NA,CSWF Genetics: 2018 Liver and Tissue,A4,"clear bottom tray, 50 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"E3, E4, E5, E6, E7","clear bottom tray, 100 spaces",2018-04-11 00:00:00,adult,416,370,429240,2877440,Shell Island Rd,,,F,429240,2877440,West
+102,1,102,BP02-19SEP24,2024-09-19,SEP,2024,female,CSWF Python Genetics: Anterior 2024,H4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,I5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,H4,"clear bottom tray, 100 spaces",,,,,,,,,,2024-10-02 00:00:00,adult,246,218,429351,2887008,Lely Resort,,,F,429351,2887008,West
+103,1,103,BP01-27JUN25,2025-06-27,,NA,male,,,,,,,,,,,,,,,,,,,,adult,222,194,429462,2877995,Shell Island Rd,,,F,429462,2877995,West
+104,1,104,BP01-19SEP24,2024-09-19,SEP,2024,male,CSWF Python Genetics: Anterior 2024,H3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,I4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,H3,"clear bottom tray, 100 spaces",,,,,,,,,,2024-10-02 00:00:00,adult,229,201,429494,2885177,Lely Resort,,,F,429494,2885177,West
+105,1,105,BP01-27JUN24,2024-06-27,JUN,2024,male,,,,CSWF Python Genetics: Posterior 2024,G2,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,juvenile,155,134,429753,2875299,Collier Blvd; S,,,F,429753,2875299,West
+106,1,106,BP01-07DEC24,2024-12-07,,NA,female,,,,,,,,,,,,,,,,,,,,adult,408,361,429772,2876795,Collier Blvd; S,,,F,429772,2876795,West
+107,1,107,BP01-10OCT24,2024-10-10,OCT,2024,male,CSWF Python Genetics: Anterior 2024,H8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,J2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,H8,"clear bottom tray, 100 spaces",,,,,,,,,,2025-01-17 00:00:00,adult,262,227,429836,2877505,Collier Blvd; S,,,F,429836,2877505,West
+108,1,108,BP01-28SEP24,2024-09-28,SEP,2024,male,CSWF Python Genetics: Anterior 2024,H7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,I9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,H7,"clear bottom tray, 100 spaces",,,,,,,,,,2024-10-02 00:00:00,adult,217,292,429855,2875595,Mainsail Drive ,,,F,429855,2875595,West
+109,1,109,BP01-17AUG24,2024-08-17,AUG,2024,male,CSWF Python Genetics: Anterior 2024,G7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,H6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,G7,"clear bottom tray, 100 spaces",,,,,,,,,,2024-09-09 00:00:00,adult,213,187,429857,2878543,Shell Island Rd,,,F,429857,2878543,West
+110,1,110,BP01-24APR24,2024-04-24,APR,2024,male,CSWF Python Genetics: Anterior 2024,F3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,F3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,F3,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-09 00:00:00,adult,220,191,430019,2881684,Collier Blvd; S,,,F,430019,2881684,West
+111,1,111,BP01-24OCT24,2024-10-24,OCT,2024,male,CSWF Python Genetics: Anterior 2024,H10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,J4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,H10,"clear bottom tray, 100 spaces",,,,,,,,,,2024-11-22 00:00:00,adult,259,225,430174,2866121,Marco Island,,,F,430174,2866121,West
+112,1,112,BP01-10AUG25,2025-08-10,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,71.6,62.5,430235,2875696,Mainsail Drive ,,,F,430235,2875696,West
+113,1,113,BP04-29JAN25,2025-01-29,,NA,male,,,,,,,,,,,,,,,,,,,,adult,321,280,430901,2883346,Marco Raw Water,,,F,430901,2883346,West
+114,1,114,BP01-06AUG25,2025-08-06,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,75.6,66,430949,2865369,Horrs Island,,,F,430949,2865369,West
+115,1,115,BP01-04AUG24,2024-08-04,AUG,2024,male,,,,CSWF Python Genetics: Posterior 2024,H3,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,71.8,63,431130,2869024,San Marco Rd,,,F,431130,2869024,West
+116,1,116,BP01-09NOV24,2024-11-09,NOV,2024,female,CSWF Python Genetics: Anterior 2024,I2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,J6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,I2,"clear bottom tray, 100 spaces",,,,,,,,,,2024-11-20 00:00:00,adult,244,211,431132.6,2884438,Collier Blvd; N,,,F,431133,2884438,West
+117,1,117,BP06-13FEB25,2025-02-13,,NA,female,,,,,,,,,,,,,,,,,,,,adult,311,274,431212,2883197,Marco Raw Water,,,F,431212,2883197,West
+118,1,118,EDD-BP01-17MAY24,2024-05-17,MAY,2024,female,CSWF Python Genetics: Anterior 2024,F9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,F9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,F9,"clear bottom tray, 100 spaces",,,,,,,,,,NA,adult,261,231,431261,2902536,Collier Blvd; N,,,F,431261,2902536,West
+119,1,119,BP02-09DEC24,2024-12-09,,NA,female,,,,,,,,,,,,,,,,,,,,adult,500,445,431310,2883852,Winding Cypress,,,F,431310,2883852,West
+120,1,120,BP01-31DEC24,2024-12-31,,NA,male,,,,,,,,,,,,,,,,,,,,adult,262,227,431342,2883840,Winding Cypress,,,F,431342,2883840,West
+121,1,121,BP02-30APR24,2024-04-30,APR,2024,male,CSWF Python Genetics: Anterior 2024,F6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,F6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,F6,"clear bottom tray, 100 spaces",,,,,,,,,,2024-08-20 00:00:00,adult,264,229,431416,2882865,Winding Cypress,,,F,431416,2882865,West
+122,1,122,BP02-15DEC24,2024-12-15,,NA,male,,,,,,,,,,,,,,,,,,,,adult,322,279,431694,2881112,Manatee Rd,,,F,431694,2881112,West
+123,1,123,BP01-30APR24,2024-04-30,APR,2024,female,CSWF Python Genetics: Anterior 2024,F5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,F5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,F5,"clear bottom tray, 100 spaces",,,,,,,,,,2024-03-28 00:00:00,adult,435,385,432039,2883758,Winding Cypress,,,F,432039,2883758,West
+124,1,124,BP04-20FEB25,2025-02-20,,NA,female,,,,,,,,,,,,,,,,,,,,adult,415,365,432042,2884110,Winding Cypress,,,F,432042,2884110,West
+125,1,125,BP01-20MAY25,2025-05-20,,NA,male,,,,,,,,,,,,,,,,,,,,adult,274,240,432086,2879626,Fiddlers Creek,,,F,432086,2879626,West
+126,1,126,BP02-19NOV24,2024-11-19,NOV,2024,female,CSWF Python Genetics: Anterior 2024,I6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,J10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,I6,"clear bottom tray, 100 spaces",,,,,,,,,,2024-11-20 00:00:00,adult,323,284,432186,2875907,Mainsail Drive ,,,F,432186,2875907,West
+127,1,127,BP03-05FEB25,2025-02-05,,NA,female,,,,,,,,,,,,,,,,,,,,adult,414,361,432331,2882671,Winding Cypress,,,F,432331,2882671,West
+128,1,128,BP01-19JAN25,2025-01-19,,NA,male,,,,,,,,,,,,,,,,,,,,adult,342,300,432566,2882133,Winding Cypress,,,F,432566,2882133,West
+129,1,129,BP01-09JUN25,2025-06-09,,NA,male,,,,,,,,,,,,,,,,,,,,adult,201,177,432629,2895197,Golden Gate Estates; W,,,F,432629,2895197,West
+130,1,130,BP01-30MAR25,2025-03-30,,NA,male,,,,,,,,,,,,,,,,,,,,adult,288,253,432728,2880983,Tamiami Trail,,,F,432728,2880983,West
+131,1,131,BP03-11DEC24,2024-12-11,,NA,female,,,,,,,,,,,,,,,,,,,,adult,462,412,432743,2881527,Winding Cypress,,,F,432743,2881527,West
+132,1,132,BP01-21FEB18,2018-02-21,FEB,2018,female,,,,NA,NA,NA,CSWF Genetics: 2018 Liver and Tissue,B3,"clear bottom tray, 50 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"F4, F5, F6","clear bottom tray, 100 spaces",2018-02-23 00:00:00,adult,389,338,432907,2875847,Road to Nowhere,,,F,432907,2875847,West
+133,1,133,BP02-09FEB24,2024-02-09,FEB,2024,female,CSWF Python Genetics: Anterior 2024,B10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,B10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,B10,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-31 00:00:00,adult,430,377,433009,2889597,Quarry edge North Belle Meade,,,F,433009,2889597,West
+134,1,134,BP01-27MAY25,2025-05-27,,NA,female,,,,,,,,,,,,,,,,,,,,adult,254,223,433087,2880623,Imperial Wildnerness community,,,F,433087,2880623,West
+135,1,135,BP01-03JUL24,2024-07-03,JUL,2024,female,CSWF Python Genetics: Anterior 2024,G2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,G5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,G2,"clear bottom tray, 100 spaces",,,,,,,,,,2024-07-03 00:00:00,adult,193,174,433309,2881323,Reflection Lakes,,,F,433309,2881323,West
+136,1,136,BP01-01JUL24,2024-07-01,JUL,2024,male,,,,CSWF Python Genetics: Posterior 2024,G3,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,74.4,65.3,433545,2896426,Hideout Golf Club,,,F,433545,2896426,West
+137,1,137,BP01-13MAR25,2025-03-13,,NA,female,,,,,,,,,,,,,,,,,,,,adult,322,282,433780,2884596,Belle Meade,,,F,433780,2884596,West
+138,1,138,BP01-16JAN18,2018-01-16,JAN,2018,female,,,,NA,NA,NA,CSWF Genetics: 2017-2018 Liver and Tissue,J4,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"D4, D5","clear bottom tray, 100 spaces",2018-01-19 00:00:00,adult,300,263,434287,2876725,RIBS,,,F,434287,2876725,West
+139,1,139,BP03-12DEC17,2017-12-12,DEC,2017,male,,,,NA,NA,NA,CSWF Genetics: 2017-2018 Liver and Tissue,I1,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"B10, C1","clear bottom tray, 100 spaces",2018-01-05 00:00:00,adult,259,220,434505,2877288,"Fiddler's Agricultural, W Line",,,F,434505,2877288,West
+140,1,140,BP01-28DEC17,2017-12-28,DEC,2017,male,,,,NA,NA,NA,CSWF Genetics: 2017-2018 Liver and Tissue,I9,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"C9, C10","clear bottom tray, 100 spaces",2018-01-05 00:00:00,adult,277,238,434593,2877149,"Fiddler's Agricultural, S Line",,,F,434593,2877149,West
+141,1,141,BP01-15AUG24,2024-08-15,AUG,2024,male,,,,CSWF Python Genetics: Posterior 2024,H5,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,77,67.9,434710,2879937,Greenway Rd; Mesquite Dr,,,F,434710,2879937,West
+142,1,142,BP01-30JUL25,2025-07-30,,NA,male,,,,,,,,,,,,,,,,,,,,adult,236,205,434795,2879461,Tamiami Trail,,,F,434795,2879461,West
+143,1,143,BP03-29JAN25,2025-01-29,,NA,female,,,,,,,,,,,,,,,,,,,,adult,504,451,434827,2882809,N of Greenway Rd,,,F,434827,2882809,West
+144,1,144,BP01-29JAN18,2018-01-29,JAN,2018,female,,,,NA,NA,NA,CSWF Genetics: 2017-2018 Liver and Tissue,J9,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"D6, D7, D8, D9","clear bottom tray, 100 spaces",2018-02-23 00:00:00,adult,306,278,434854,2877173,Gargulio ,,,F,434854,2877173,West
+145,1,145,BP01-20FEB25,2025-02-20,,NA,female,,,,,,,,,,,,,,,,,,,,adult,476,421,434943,2876181,S of Fiddler's Agricultural,,,F,434943,2876181,West
+146,1,146,BP02-20DEC24,2024-12-20,,NA,male,,,,,,,,,,,,,,,,,,,,adult,307,268,434975,2882943,Wiggins,,,F,434975,2882943,West
+147,1,147,BP07-15FEB18,2018-02-15,FEB,2018,female,,,,NA,NA,NA,CSWF Genetics: 2018 Liver and Tissue,A10,"clear bottom tray, 50 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"E10, F1, F2","clear bottom tray, 100 spaces",2018-02-23 00:00:00,adult,448,394,434979,2882427,Wiggins,,,F,434979,2882427,West
+148,1,148,BP01-15FEB18,2018-02-15,FEB,2018,male,,,,NA,NA,NA,CSWF Genetics: 2018 Liver and Tissue,A7,"clear bottom tray, 50 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"E8, E9","clear bottom tray, 100 spaces",2018-02-23 00:00:00,adult,291,257,434981,2882432,Wiggins,,,F,434981,2882432,West
+149,1,149,BP02-20FEB25,2025-02-20,,NA,female,,,,,,,,,,,,,,,,,,,,adult,460,409,435029,2882639,Wiggins,,,F,435029,2882639,West
+150,1,150,BP03-20FEB25,2025-02-20,,NA,male,,,,,,,,,,,,,,,,,,,,adult,262,229,435029,2882639,Wiggins,,,F,435029,2882639,West
+151,1,151,BP01-11DEC24,2024-12-11,,NA,male,,,,,,,,,,,,,,,,,,,,adult,248,215,435182,2881084,Syngenta Agricultural,,,F,435182,2881084,West
+152,1,152,BP01-11DEC17,2017-12-11,DEC,2017,female,,,,NA,NA,NA,CSWF Genetics: 2017-2018 Liver and Tissue,H10,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"B8, B9","clear bottom tray, 100 spaces",2017-12-29 00:00:00,adult,341,307,435313,2880875,Fritchey Rd,,,F,435313,2880875,West
+153,1,153,BP02-11DEC24,2024-12-11,,NA,male,,,,,,,,,,,,,,,,,,,,adult,281,243,435331,2881445,Syngenta Agricultural,,,F,435331,2881445,West
+154,1,154,BP01-04MAR25,2025-03-04,,NA,female,,,,,,,,,,,,,,,,,,,,adult,279,246,435499,2876632,Eagle Island,,,F,435499,2876632,West
+155,1,155,BP01-31JAN18,2018-01-31,JAN,2018,female,,,,NA,NA,NA,CSWF Genetics: 2018 Liver and Tissue,A1,"clear bottom tray, 50 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"D10, E1, E2","clear bottom tray, 100 spaces",2018-02-23 00:00:00,adult,447,392,435558,2880718,Fritchey Rd,,,F,435558,2880718,West
+156,1,156,BP01-21FEB24,2024-02-21,FEB,2024,female,CSWF Python Genetics: Anterior 2024,C3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,C3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,C3,"clear bottom tray, 100 spaces",,,,,,,,,,2024-06-12 00:00:00,adult,470,416,435606,2876829,PSRP SW of canal grid,,,F,435606,2876829,West
+157,1,157,BP02-21FEB24,2024-02-21,FEB,2024,male,CSWF Python Genetics: Anterior 2024,C4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,C4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,C4,"clear bottom tray, 100 spaces",,,,,,,,,,2024-03-14 00:00:00,adult,348,312,435606,2876829,PSRP SW of canal grid,,,F,435606,2876829,West
+158,1,158,BP03-21FEB24,2024-02-21,FEB,2024,male,CSWF Python Genetics: Anterior 2024,C5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,C5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,C5,"clear bottom tray, 100 spaces",,,,,,,,,,NA,adult,361,315,435606,2876829,PSRP SW of canal grid,,,F,435606,2876829,West
+159,1,159,BP01-22FEB24,2024-02-22,FEB,2024,female,CSWF Python Genetics: Anterior 2024,D2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,D2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,D2,"clear bottom tray, 100 spaces",,,,,,,,,,2024-03-14 00:00:00,adult,350,311,435606,2876829,Eagle Island,,,F,435606,2876829,West
+160,1,160,BP01-04JAN24,2024-01-04,JAN,2024,male,CSWF Python Genetics: Anterior 2024,A1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,A1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,A1,"clear bottom tray, 100 spaces",,,,,,,,,,NA,adult,225,197,435744,2876345,Auto Ranch Rd,,no necropsy record but sample exists,F,435744,2876345,West
+161,1,161,BP01-12MAY25,2025-05-12,,NA,female,,,,,,,,,,,,,,,,,,,,adult,338,320,435776,2881439,Laredo Street,,,F,435776,2881439,West
+162,1,162,BP01-29JAN24,2024-01-29,JAN,2024,female,CSWF Python Genetics: Anterior 2024,B2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,B2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,B2,"clear bottom tray, 100 spaces",,,,,,,,,,2024-03-01 00:00:00,adult,439,384,435797,2875945,RBNERR East,,,F,435797,2875945,West
+163,1,163,BP02-18MAR21,2021-03-18,MAR,2021,male,,,,H,J10,"orange bottom tray, 100 spaces",LIVER K,5,"red cardboard tray, 81 spaces",,,,,,,,,,2021-04-26 00:00:00,adult,260,224,436034,2879651,Trinity Pl,,sample missing,F,436034,2879651,West
+164,1,164,BP01-12MAR24,2024-03-12,MAR,2024,female,CSWF Python Genetics: Anterior 2024,E6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,E6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,E6,"clear bottom tray, 100 spaces",,,,,,,,,,2024-04-15 00:00:00,adult,457,404,436333,2882589,Wiggins,,,F,436333,2882589,West
+165,1,165,BP01-05SEP24,2024-09-05,SEP,2024,male,CSWF Python Genetics: Anterior 2024,G10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,H10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,G10,"clear bottom tray, 100 spaces",,,,,,,,,,2024-09-13 00:00:00,adult,246,215,436492,2878293,Tamiami Trail,,,F,436492,2878293,West
+166,1,166,BP01-13AUG25,2025-08-13,,NA,female,,,,,,,,,,,,,,,,,,,,adult,275,242,436659,2878167,Tamiami Trail,,,F,436659,2878167,West
+167,1,167,BP02-01DEC15,2015-12-01,DEC,2015,male,CSWF Python Genetics: TISSUE 2012-2016,E9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Tissue 2012-2015,E5,"clear bottom tray, 50 spaces",CSWF Python Genetics: Tissue 2012-2015,E6,"clear bottom tray, 50 spaces",,,,,,,,,,2020-09-04 00:00:00,juvenile,122,108,436739,2879791,Wiggins,,,F,436739,2879791,West
+168,1,168,BP04-12DEC17,2017-12-12,DEC,2017,male,,,,NA,NA,NA,CSWF Genetics: 2017-2018 Liver and Tissue,I2,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"C2, C3","clear bottom tray, 100 spaces",2018-01-05 00:00:00,adult,261,223,436747,2879960,Wiggins,,,F,436747,2879960,West
+169,1,169,BP01-20MAR25,2025-03-20,,NA,female,,,,,,,,,,,,,,,,,,,,adult,296,262,436786,2881219,Wiggins,,,F,436786,2881219,West
+170,1,170,BP02-26DEC17,2017-12-26,DEC,2017,female,,,,NA,NA,NA,CSWF Genetics: 2017-2018 Liver and Tissue,I8,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,"C7, C8","clear bottom tray, 100 spaces",2018-01-05 00:00:00,adult,462,408,436789,2881241,Wiggins,,,F,436789,2881241,West
+171,1,171,BP01-24NOV20,2020-11-24,NOV,2020,female,CON 3,22,"red cardboard tray, 81 spaces",,,NA,NA,NA,NA,,,,,,,,,,2020-12-11 00:00:00,adult,462,410,436825,2881448,Wiggins,,,F,436825,2881448,West
+172,1,172,BP01-07FEB24,2024-02-07,FEB,2024,female,CSWF Python Genetics: Anterior 2024,B7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,B7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,B7,"clear bottom tray, 100 spaces",,,,,,,,,,2024-07-30 00:00:00,adult,455,408,436911,2881477,W. Sentel,,,F,436911,2881477,West
+173,1,173,BP01-07JUL24,2024-07-07,JUL,2024,male,CSWF Python Genetics: Anterior 2024,G3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,G6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,G3,"clear bottom tray, 100 spaces",,,,,,,,,,2024-08-02 00:00:00,adult,262,226,437046,2879385,Riggs Rd,,,F,437046,2879385,West
+174,1,174,BP01-08FEB24,2024-02-08,FEB,2024,female,CSWF Python Genetics: Anterior 2024,B8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,B8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,B8,"clear bottom tray, 100 spaces",,,,,,,,,,2024-08-02 00:00:00,adult,495,437,437270,2881436,E. Sentel,,,F,437270,2881436,West
+175,1,175,BP01-07JUL25,2025-07-07,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,160,139,437352,2877894,W. Sentel,,,F,437352,2877894,West
+176,1,176,BP01-18AUG24,2024-08-18,AUG,2024,male,,,,CSWF Python Genetics: Posterior 2024,H7,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,73,63.3,437542,2877512,Tamiami Trail,,,F,437542,2877512,West
+177,1,177,BP01-31JAN24,2024-01-31,JAN,2024,female,CSWF Python Genetics: Anterior 2024,B5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,B5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,B5,"clear bottom tray, 100 spaces",,,,,,,,,,2025-01-17 00:00:00,adult,488,434,437768,2888415,Belle Meade,,,F,437768,2888415,West
+178,1,178,BP02-10AUG25,2025-08-10,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,168,149,437814,2886426,Sabal Palm,,,F,437814,2886426,West
+179,1,179,BP01-23DEC24,2024-12-23,,NA,female,,,,,,,,,,,,,,,,,,,,adult,248,218,437818,2881433,Rouge River Farms,,,F,437818,2881433,West
+180,1,180,BP01-28MAR17,2017-03-28,MAR,2017,female,,,,NA,NA,,CSWF Python Genetics: Liver and Tissue: 2016-2021,G3,"clear bottom tray, 100 spaces",,,,,,,CSWF Python Genetics: Liver Duplicates 2016 - 2019,A7,"clear bottom tray, 100 spaces",2017-04-21 00:00:00,adult,467,413,438959,2877014,41 North,,,F,438959,2877014,West
+181,1,181,BP01-11SEP24,2024-09-11,SEP,2024,female,,,,CSWF Python Genetics: Posterior 2024,I2,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,2024-09-13 00:00:00,hatchling,109,95,439019,2876453,Tamiami Trail,,,F,439019,2876453,West
+182,1,182,BP01-28FEB25,2025-02-28,,NA,female,,,,,,,,,,,,,,,,,,,,adult,512,458,439536,2876289,N of Tamiami Trail,,,F,439536,2876289,West
+183,1,183,BP02-28FEB25,2025-02-28,,NA,male,,,,,,,,,,,,,,,,,,,,adult,330,284,439547,2876290,N of Tamiami Trail,,,F,439547,2876290,West
+184,1,184,BP01-05FEB21,2021-02-05,FEB,2021,female,,,,H,G2,"orange bottom tray, 100 spaces",,,,,,,,,,,,,,adult,461,405,440313,2881800,Rouge River Farms,,,F,440313,2881800,West
+185,1,185,BP01-20DEC24,2024-12-20,,NA,female,,,,,,,,,,,,,,,,,,,,adult,500,445,440320,2877150,Six  L's Agricultural Buffer,,,F,440320,2877150,West
+186,1,186,BP01-27DEC24,2024-12-27,,NA,male,,,,,,,,,,,,,,,,,,,,adult,249,217,440715.7,2875193.38,Tamiami Trail,,,F,440716,2875193,West
+187,1,187,BP01-02FEB25,2025-02-02,,NA,male,,,,,,,,,,,,,,,,,,,,adult,237,207,440768,2874874,Collier Seminole State Park,,,F,440768,2874874,West
+188,1,188,BP01-15JUL25,2025-07-15,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,72,62,440972,2874971,Tamiami Trail,,,F,440972,2874971,West
+189,1,189,BP02-15JUL25,2025-07-15,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,69,61,440972,2874971,Tamiami Trail,,,F,440972,2874971,West
+190,1,190,BP03-15JUL25,2025-07-15,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,71,62,440972,2874971,Tamiami Trail,,,F,440972,2874971,West
+191,1,191,BP04-15JUL25,2025-07-15,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,70,60,440972,2874971,Tamiami Trail,,,F,440972,2874971,West
+192,1,192,BP05-15JUL25,2025-07-15,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,72,63,440972,2874971,Tamiami Trail,,,F,440972,2874971,West
+193,1,193,BP01-29JAN25,2025-01-29,,NA,female,,,,,,,,,,,,,,,,,,,,adult,501,448,441040,2878711,New Land,,,F,441040,2878711,West
+194,1,194,BP01-02AUG25,2025-08-02,,NA,male,,,,,,,,,,,,,,,,,,,,adult,243,210,441056,2874892,Tamiami Trail,,,F,441056,2874892,West
+195,1,195,BP02-29JAN25,2025-01-29,,NA,female,,,,,,,,,,,,,,,,,,,,adult,504,451,441126,2880882,Duda,,,F,441126,2880882,West
+196,1,196,BP01-29DEC24,2024-12-29,,NA,male,,,,,,,,,,,,,,,,,,,,adult,303,263,441258,2881174,Six L's Agriculturral Buffer,,,F,441258,2881174,West
+197,1,197,BP01-12FEB24,2024-02-12,FEB,2024,female,CSWF Python Genetics: Anterior 2024,C2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,C2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,C2,"clear bottom tray, 100 spaces",,,,,,,,,,2024-09-05 00:00:00,adult,470,417,441357,2878698,Belle Meade,,,F,441357,2878698,West
+198,1,198,BP02-22FEB24,2024-02-22,FEB,2024,female,CSWF Python Genetics: Anterior 2024,D3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,D3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,D3,"clear bottom tray, 100 spaces",,,,,,,,,,2024-03-01 00:00:00,adult,444,400,442054,2876366,Northern Border with Belle Meade,,,F,442054,2876366,West
+199,1,199,BP01-10FEB25,2025-02-10,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,157,137,442362,2874419,Tamiami Trail,,,F,442362,2874419,West
+200,1,200,BP01-19DEC24,2024-12-19,,NA,female,,,,,,,,,,,,,,,,,,,,adult,445,390,444298,2879198,Miller Canal; 108 Ave,,,F,444298,2879198,West
+201,1,201,BP02-08JAN25,2025-01-08,,NA,female,,,,,,,,,,,,,,,,,,,,adult,277,242,444531,2890342,Miller Canal and 58th Ave,,,F,444531,2890342,West
+202,1,202,BP01-12APR25,2025-04-12,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,156,137,444565,2877774,Miller Canal; 120 Ave,,,F,444565,2877774,West
+203,1,203,BP01-14APR25,2025-04-14,,NA,female,,,,,,,,,,,,,,,,,,,,adult,470,420,444566,2877299,Miller Canal; 122 Ave,,,F,444566,2877299,West
+204,1,204,BP01-27JAN24,2024-01-27,JAN,2024,female,CSWF Python Genetics: Anterior 2024,B1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,B1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,B1,"clear bottom tray, 100 spaces",,,,,,,,,,2024-02-05 00:00:00,adult,275,243,444589,2882661,"Faka Union Canal, 96 Ave",,,F,444589,2882661,West
+205,1,205,BP01-30JAN24,2024-01-30,JAN,2024,female,CSWF Python Genetics: Anterior 2024,B3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,B3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,B3,"clear bottom tray, 100 spaces",,,,,,,,,,NA,adult,446,392,444597,2882218,"Faka Union Canal, 98th Ave",,,F,444597,2882218,West
+206,1,206,BP02-30JAN24,2024-01-30,JAN,2024,male,CSWF Python Genetics: Anterior 2024,B4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,B4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,B4,"clear bottom tray, 100 spaces",,,,,,,,,,2024-02-05 00:00:00,adult,291,252,444597,2882218,"Faka Union Canal, 98th Ave",,,F,444597,2882218,West
+207,1,207,BP01-08JAN25,2025-01-08,,NA,female,,,,,,,,,,,,,,,,,,,,adult,430,384,444722,2874715,South of Miller Canal,,,F,444722,2874715,West
+208,1,208,BP05-27FEB25,2025-02-27,,NA,male,,,,,,,,,,,,,,,,,,,,adult,280,246,445567,2882463,W of Everglades Blvd; 96 Ave,,,F,445567,2882463,West
+209,1,209,BP06-27FEB25,2025-02-27,,NA,male,,,,,,,,,,,,,,,,,,,,adult,282,245,445567,2882463,W of Everglades Blvd; 96 Ave,,,F,445567,2882463,West
+210,1,210,BP04-27FEB25,2025-02-27,,NA,female,,,,,,,,,,,,,,,,,,,,adult,442,395,445567,2882463,W of Everglades Blvd; 96 Ave,,,F,445567,2882463,West
+211,1,211,BP01-05MAY25,2025-05-05,,NA,female,,,,,,,,,,,,,,,,,,,,adult,336,299,446275,2876000,Miller Canal; E,,,F,446275,2876000,West
+212,1,212,BP02-05MAY25,2025-05-05,,NA,female,,,,,,,,,,,,,,,,,,,,adult,519,463,446287,2876011,Miller Canal; E,,,F,446287,2876011,West
+213,1,213,BP02-19FEB25,2025-02-19,,NA,male,,,,,,,,,,,,,,,,,,,,adult,323,282,447413,2881352,W of Faka Union Restoration; 102 Ave,,,F,447413,2881352,West
+214,1,214,BP03-19FEB25,2025-02-19,,NA,female,,,,,,,,,,,,,,,,,,,,adult,445,397,447413,2881352,W of Faka Union Restoration; 102 Ave,,,F,447413,2881352,West
+215,1,215,BP01-19FEB25,2025-02-19,,NA,male,,,,,,,,,,,,,,,,,,,,adult,343,300,447427,2878350,W of Faka Union Restoration; 118 Ave,,,F,447427,2878350,West
+216,1,216,BP02-12MAR25,2025-03-12,,NA,female,,,,,,,,,,,,,,,,,,,,adult,348,306,447502,2881327,W of Faka Union Restoration; 102 Ave,,,F,447502,2881327,West
+217,1,217,BP03-12MAR25,2025-03-12,,NA,male,,,,,,,,,,,,,,,,,,,,adult,333,320,447502,2881327,W of Faka Union Restoration; 102 Ave,,,F,447502,2881327,West
+218,1,218,BP04-12MAR25,2025-03-12,,NA,male,,,,,,,,,,,,,,,,,,,,adult,331,287,447502,2881327,W of Faka Union Restoration; 102 Ave,,,F,447502,2881327,West
+219,1,219,BP05-12MAR25,2025-03-12,,NA,male,,,,,,,,,,,,,,,,,,,,adult,322,280,447502,2881327,W of Faka Union Restoration; 102 Ave,,,F,447502,2881327,West
+220,1,220,BP01-27FEB25,2025-02-27,,NA,female,,,,,,,,,,,,,,,,,,,,adult,441,390,447529,2878473,W of Faka Union Restoration; 118 Ave,,,F,447529,2878473,West
+221,1,221,BP01-07FEB25,2025-02-07,,NA,female,,,,,,,,,,,,,,,,,,,,adult,434,385,447536,2880484,W of Faka Union Restoration; 106 Ave,,,F,447536,2880484,West
+222,1,222,BP03-27FEB25,2025-02-27,,NA,male,,,,,,,,,,,,,,,,,,,,adult,302,262,447540,2881316,W of Faka Union Restoration; 102 Ave,,,F,447540,2881316,West
+223,1,223,BP02-27FEB25,2025-02-27,,NA,female,,,,,,,,,,,,,,,,,,,,adult,461,406,447540,2881316,W of Faka Union Restoration; 102 Ave,,,F,447540,2881316,West
+224,1,224,BP02-11FEB25,2025-02-11,,NA,female,,,,,,,,,,,,,,,,,,,,adult,455,401,447554,2882495,W of Faka Union Restoration; 96 Ave,,,F,447554,2882495,West
+225,1,225,BP02-23JAN24,2024-01-23,JAN,2024,female,CSWF Python Genetics: Anterior 2024,A10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,A10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,A10,"clear bottom tray, 100 spaces",,,,,,,,,,2024-06-12 00:00:00,adult,415,375,447669,2883040,"Desoto Blvd, 108 Ave ",,,F,447669,2883040,West
+226,1,226,BP01-19JAN24,2024-01-19,JAN,2024,male,CSWF Python Genetics: Anterior 2024,A4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,A4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,A4,"clear bottom tray, 100 spaces",,,,,,,,,,2024-02-26 00:00:00,adult,246,214,447675,2883495,"Faka Union Canal, 92 Ave",,,F,447675,2883495,West
+227,1,227,BP02-19JAN24,2024-01-19,JAN,2024,male,CSWF Python Genetics: Anterior 2024,A5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,A5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,A5,"clear bottom tray, 100 spaces",,,,,,,,,,NA,adult,280,241,447675,2883495,"Faka Union Canal, 92 Ave",,no necropsy record but sample exists,F,447675,2883495,West
+228,1,228,BP03-19JAN24,2024-01-19,JAN,2024,female,CSWF Python Genetics: Anterior 2024,A6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,A6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,A6,"clear bottom tray, 100 spaces",,,,,,,,,,2025-01-17 00:00:00,adult,445,390,447675,2883495,"Faka Union Canal, 92 Ave",,,F,447675,2883495,West
+229,1,229,BP04-19JAN24,2024-01-19,JAN,2024,male,CSWF Python Genetics: Anterior 2024,A7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,A7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,A7,"clear bottom tray, 100 spaces",,,,,,,,,,2024-02-26 00:00:00,adult,275,238,447675,2883495,"Faka Union Canal, 92 Ave",,,F,447675,2883495,West
+230,1,230,BP05-19JAN24,2024-01-19,JAN,2024,female,CSWF Python Genetics: Anterior 2024,A8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,A8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,A8,"clear bottom tray, 100 spaces",,,,,,,,,,2024-07-30 00:00:00,adult,451,400,447675,2883495,"Faka Union Canal, 92 Ave",,,F,447675,2883495,West
+231,1,231,BP01-23JAN24,2024-01-23,JAN,2024,female,CSWF Python Genetics: Anterior 2024,A9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,A9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,A9,"clear bottom tray, 100 spaces",,,,,,,,,,2024-07-30 00:00:00,adult,446,393,447677,2883138,"Faka Union Canal, 94 Ave",,,F,447677,2883138,West
+232,1,232,BP01-07MAY24,2024-05-07,MAY,2024,female,CSWF Python Genetics: Anterior 2024,F8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,F8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,F8,"clear bottom tray, 100 spaces",,,,,,,,,,2024-06-20 00:00:00,adult,229,201,447714,2876241,"Faka Union Restoration, 128 Ave",,,F,447714,2876241,West
+233,1,233,BP01-11FEB24,2024-02-11,FEB,2024,female,CSWF Python Genetics: Anterior 2024,C1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,C1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,C1,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-09 00:00:00,adult,366,325,447719,2881449,"Faka Union Canal, 102 Ave",,,F,447719,2881449,West
+234,1,234,BP02-08FEB24,2024-02-08,FEB,2024,male,CSWF Python Genetics: Anterior 2024,B9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,B9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,B9,"clear bottom tray, 100 spaces",,,,,,,,,,2024-03-01 00:00:00,adult,300,260,447747,2881872,"Faka Union Canal, 102 Ave",,,F,447747,2881872,West
+235,1,235,BP01-19JAN21,2021-01-19,JAN,2021,male,CON 3,49,"red cardboard tray, 81 spaces",,,NA,I,F2,,,,,,,,,,,NA,adult,350,304,447751,2884121,"Faka Union Canal, 90 Ave",,,F,447751,2884121,West
+236,1,236,BP01-06MAR24,2024-03-06,MAR,2024,male,CSWF Python Genetics: Anterior 2024,D8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,D8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,D8,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-22 00:00:00,adult,340,295,447768,2877610,"Faka Union Canal, 116 Ave",,,F,447768,2877610,West
+237,1,237,BP02-06MAR24,2024-03-06,MAR,2024,female,CSWF Python Genetics: Anterior 2024,D9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,D9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,D9,"clear bottom tray, 100 spaces",,,,,,,,,,2024-10-04 00:00:00,adult,363,321,447768,2877610,"Faka Union Canal, 116 Ave",,,F,447768,2877610,West
+238,1,238,BP01-09JAN24,2024-01-09,JAN,2024,male,CSWF Python Genetics: Anterior 2024,A2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,A2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,A2,"clear bottom tray, 100 spaces",,,,,,,,,,2024-02-26 00:00:00,adult,314,271,447777,2882675,"Faka Union Canal, 96 Ave",,,F,447777,2882675,West
+239,1,239,BP02-09JAN24,2024-01-09,JAN,2024,female,CSWF Python Genetics: Anterior 2024,A3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,A3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,A3,"clear bottom tray, 100 spaces",,,,,,,,,,2024-03-01 00:00:00,adult,360,317,447777,2882675,"Faka Union Canal, 96 Ave",,,F,447777,2882675,West
+240,1,240,BP01-20MAR24,2024-03-20,MAR,2024,female,CSWF Python Genetics: Anterior 2024,E7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,E7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,E7,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-15 00:00:00,adult,320,275,447844,2883215,Faka Union Restoration,,,F,447844,2883215,West
+241,1,241,BP03-02JAN25,2025-01-02,,NA,female,,,,,,,,,,,,,,,,,,,,adult,468,418,447877,2880680,"Faka Union Restoration, 106 Ave",,,F,447877,2880680,West
+242,1,242,BP02-02JAN25,2025-01-02,,NA,male,,,,,,,,,,,,,,,,,,,,adult,328,287,447889,2880675,"Faka Union Restoration, 106 Ave",,,F,447889,2880675,West
+243,1,243,BP06-19FEB25,2025-02-19,,NA,male,,,,,,,,,,,,,,,,,,,,adult,361,316,447893,2882184,E of Faka Union Restoration; 98 Ave,,,F,447893,2882184,West
+244,1,244,BP01-19MAR25,2025-03-19,,NA,female,,,,,,,,,,,,,,,,,,,,adult,363,324,447894,2882154,"E of Faka Union Restoration , 98th Ave",,,F,447894,2882154,West
+245,1,245,BP04-19FEB25,2025-02-19,,NA,female,,,,,,,,,,,,,,,,,,,,adult,469,411,447910,2882190,E of Faka Union Restoration; 98 Ave,,,F,447910,2882190,West
+246,1,246,BP05-19FEB25,2025-02-19,,NA,male,,,,,,,,,,,,,,,,,,,,adult,329,286,447914,2882192,E of Faka Union Restoration; 98 Ave,,,F,447914,2882192,West
+247,1,247,BP01-11FEB25,2025-02-11,,NA,female,,,,,,,,,,,,,,,,,,,,adult,456,402,447924,2881196,Faka Union Restoration; 104 Ave,,,F,447924,2881196,West
+248,1,248,BP04-11MAR24,2024-03-11,MAR,2024,female,CSWF Python Genetics: Anterior 2024,E4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,E4,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,E4,"clear bottom tray, 100 spaces",,,,,,,,,,2024-09-05 00:00:00,adult,375,328,447930,2881630,"Faka Union Restoration, 100 Ave/102 Ave",,,F,447930,2881630,West
+249,1,249,BP05-11MAR24,2024-03-11,MAR,2024,male,CSWF Python Genetics: Anterior 2024,E5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,E5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,E5,"clear bottom tray, 100 spaces",,,,,,,,,,2024-10-03 00:00:00,adult,336,292,447930,2881630,"Faka Union Restoration, 100 Ave/102 Ave",,,F,447930,2881630,West
+250,1,250,BP02-28JAN25,2025-01-28,,NA,female,,,,,,,,,,,,,,,,,,,,adult,428,378,448027,2881407,"E of Faka Union Restoration, 102 Ave",,,F,448027,2881407,West
+251,1,251,BP01-11MAR24,2024-03-11,MAR,2024,male,CSWF Python Genetics: Anterior 2024,E1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,E1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,E1,"clear bottom tray, 100 spaces",,,,,,,,,,2024-08-05 00:00:00,adult,280,244,448035,2881178,"Faka Union Restoration, 102 Ave/104 Ave",,,F,448035,2881178,West
+252,1,252,BP02-11MAR24,2024-03-11,MAR,2024,female,CSWF Python Genetics: Anterior 2024,E2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,E2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,E2,"clear bottom tray, 100 spaces",,,,,,,,,,2024-10-03 00:00:00,adult,347,315,448035,2881178,"Faka Union Restoration, 102 Ave/104 Ave",,,F,448035,2881178,West
+253,1,253,BP01-12FEB25,2025-02-12,,NA,male,,,,,,,,,,,,,,,,,,,,adult,310,271,448088,2881618,E of Faka Union Restoration; 102 Ave,,,F,448088,2881618,West
+254,1,254,BP02-12FEB25,2025-02-12,,NA,female,,,,,,,,,,,,,,,,,,,,adult,365,319,448089,2881616,E of Faka Union Restoration; 102 Ave,,,F,448089,2881616,West
+255,1,255,BP01-28JAN25,2025-01-28,,NA,female,,,,,,,,,,,,,,,,,,,,adult,423,373,448158,2883470,"E of Faka Union Restoration, 92 Ave",,,F,448158,2883470,West
+256,1,256,BP03-11MAR24,2024-03-11,MAR,2024,female,CSWF Python Genetics: Anterior 2024,E3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,E3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,E3,"clear bottom tray, 100 spaces",,,,,,,,,,2024-11-22 00:00:00,adult,471,429,448244,2881654,"Faka Union Restoration, 100 Ave/102 Ave",,,F,448244,2881654,West
+257,1,257,BP07-19FEB25,2025-02-19,,NA,female,,,,,,,,,,,,,,,,,,,,adult,320,281,448516,2883024,W of DeSoto Blvd; 95 Ave,,,F,448516,2883024,West
+258,1,258,BP08-19FEB25,2025-02-19,,NA,male,,,,,,,,,,,,,,,,,,,,adult,327,285,448520,2883043,W of DeSoto Blvd; 95 Ave,,,F,448520,2883043,West
+259,1,259,BP02-19DEC24,2024-12-19,,NA,female,,,,,,,,,,,,,,,,,,,,adult,0,0,448522,2886951,E of Faka Union Restoration; 74 Ave,,,F,448522,2886951,West
+260,1,260,BP01-02JAN25,2025-01-02,,NA,female,,,,,,,,,,,,,,,,,,,,adult,411,364,448557,2875078,"Desoto Blvd, 132 Ave",,,F,448557,2875078,West
+261,1,261,BP01-10DEC24,2024-12-10,,NA,female,,,,,,,,,,,,,,,,,,,,adult,421,411,448792,2881561,"DeSoto Blvd, 102 Ave",,,F,448792,2881561,West
+262,1,262,BP01-21FEB25,2025-02-21,,NA,female,,,,,,,,,,,,,,,,,,,,adult,378,333,449121,2874878,Faka Union Canal; W,,,F,449121,2874878,West
+263,1,263,BP02-10FEB21,2021-02-10,FEB,2021,female,,,,H,G7,"orange bottom tray, 100 spaces",,,,,,,,,,,,,,adult,501,440,449225,2874435,Faka Union Canal,,,F,449225,2874435,West
+264,1,264,BP01-21MAR25,2025-03-21,,NA,female,,,,,,,,,,,,,,,,,,,,adult,343,306,449232,2874912,Faka Union Canal; W,,,F,449232,2874912,West
+265,1,265,BP02-21MAR25,2025-03-21,,NA,male,,,,,,,,,,,,,,,,,,,,adult,327,289,449232,2874912,Faka Union Canal; W,,,F,449232,2874912,West
+266,1,266,BP01-10JUN25,2025-06-10,,NA,female,,,,,,,,,,,,,,,,,,,,adult,402,351,449344,2872878,Union Rd,,,F,449344,2872878,West
+267,1,267,BP01-20AUG24,2024-08-20,AUG,2024,female,CSWF Python Genetics: Anterior 2024,G8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,H8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,G8,"clear bottom tray, 100 spaces",,,,,,,,,,2024-09-13 00:00:00,juvenile,224,197,449349,2871340,Tamiami Trail,,,F,449349,2871340,West
+268,1,268,BP01-09JUL25,2025-07-09,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,150,133,449834,2871397,Tamiami  Trail,,,F,449834,2871397,West
+269,1,269,BP06-21FEB24,2024-02-21,FEB,2024,female,CSWF Python Genetics: Anterior 2024,C8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,C8,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,C8,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-09 00:00:00,adult,431,376,450250,2878344,"Merritt Blvd, 118 Ave",,,F,450250,2878344,West
+270,1,270,BP08-21FEB24,2024-02-21,FEB,2024,male,CSWF Python Genetics: Anterior 2024,C9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,C9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,C9,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-09 00:00:00,adult,370,323,450250,2878344,"Merritt Blvd, 118 Ave",,,F,450250,2878344,West
+271,1,271,BP09-21FEB24,2024-02-21,FEB,2024,male,CSWF Python Genetics: Anterior 2024,C10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,C10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,C10,"clear bottom tray, 100 spaces",,,,,,,,,,2024-04-15 00:00:00,adult,324,280,450250,2878344,"Merritt Blvd, 118 Ave",,,F,450250,2878344,West
+272,1,272,BP04-21FEB24,2024-02-21,FEB,2024,male,CSWF Python Genetics: Anterior 2024,C6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,C6,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,C6,"clear bottom tray, 100 spaces",,,,,,,,,,2024-03-14 00:00:00,adult,318,275,450262,2878268,"Merritt Blvd, 118 Ave",,,F,450262,2878268,West
+273,1,273,BP05-21FEB24,2024-02-21,FEB,2024,male,CSWF Python Genetics: Anterior 2024,C7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,C7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,C7,"clear bottom tray, 100 spaces",,,,,,,,,,2024-07-15 00:00:00,adult,280,243,450274,2878288,"Merritt Blvd, 118 Ave",,,F,450274,2878288,West
+274,1,274,BP10-21FEB24,2024-02-21,FEB,2024,male,CSWF Python Genetics: Anterior 2024,D1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,D1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,D1,"clear bottom tray, 100 spaces",,,,,,,,,,2024-03-14 00:00:00,adult,317,276,450274,2878288,"Merritt Blvd, 118 Ave",,,F,450274,2878288,West
+275,1,275,BP02-27JAN25,2025-01-27,,NA,female,,,,,,,,,,,,,,,,,,,,adult,435,385,451277,2879419,"E of Merrit Canal Restoration, 112 Ave",,,F,451277,2879419,West
+276,1,276,BP02-11SEP24,2024-09-11,SEP,2024,male,CSWF Python Genetics: Anterior 2024,H2,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,I3,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,H2,"clear bottom tray, 100 spaces",,,,,,,,,,2024-09-13 00:00:00,adult,218,191,451380,2870607,Tamiami Trail,,,F,451380,2870607,West
+277,1,277,BP01-12MAR25,2025-03-12,,NA,female,,,,,,,,,,,,,,,,,,,,adult,350,309,451614,2878842,W of Patterson Blvd; 116 Ave,,,F,451614,2878842,West
+278,1,278,BP03-27JAN25,2025-01-27,,NA,male,,,,,,,,,,,,,,,,,,,,adult,276,243,452125,2879561,"Patterson Blvd, 112 Ave",,,F,452125,2879561,West
+279,1,279,BP01-29SEP24,2024-09-29,SEP,2024,female,,,,CSWF Python Genetics: Posterior 2024,I10,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,104.1,91,452592,2869494,Tamiami Trail,,,F,452592,2869494,West
+280,1,280,BP06-18FEB25,2025-02-18,,NA,female,,,,,,,,,,,,,,,,,,,,adult,365,323,452948,2869158,Big Cypress Bend Boardwalk,,,F,452948,2869158,West
+281,1,281,BP02-17AUG25,2025-08-17,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,91.5,80,454779,2868533,Tamiami Trail,,,F,454779,2868533,West
+282,1,282,BP02-18DEC24,2024-12-18,,NA,female,,,,,,,,,,,,,,,,,,,,adult,419,370,455374,2882301,Seven Mile Prairie,,,F,455374,2882301,West
+283,1,283,BP01-29AUG24,2024-08-29,AUG,2024,male,CSWF Python Genetics: Anterior 2024,G9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,H9,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,G9,"clear bottom tray, 100 spaces",,,,,,,,,,2024-09-09 00:00:00,juvenile,191,166,457940,2867335,Tamiami Trail,,,F,457940,2867335,West
+284,1,284,BP01-26APR25,2025-04-26,,NA,female,,,,,,,,,,,,,,,,,,,,adult,280,248,459025,2867061,Tamiami Trail,,,F,459025,2867061,West
+285,1,285,BP01-30JUL24,2024-07-30,JUL,2024,male,,,,CSWF Python Genetics: Posterior 2024,H2,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,73,64,462726,2866225,Tamiami Trail,,,F,462726,2866225,Central
+286,1,286,BP01-03MAY24,2024-05-03,MAY,2024,male,CSWF Python Genetics: Anterior 2024,F7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,F7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,F7,"clear bottom tray, 100 spaces",,,,,,,,,,2024-06-20 00:00:00,juvenile,141,125,462795,2866176,Tamiami Trail,,,F,462795,2866176,Central
+287,1,287,BP01-16APR24,2024-04-16,APR,2024,male,CSWF Python Genetics: Anterior 2024,E10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,E10,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,E10,"clear bottom tray, 100 spaces",,,,,,,,,,2024-06-20 00:00:00,adult,216,190,463703,2871036,Jane's Scenic Dr,,,F,463703,2871036,Central
+288,1,288,BP02-16APR24,2024-04-16,APR,2024,female,CSWF Python Genetics: Anterior 2024,F1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,F1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,F1,"clear bottom tray, 100 spaces",,,,,,,,,,2024-05-15 00:00:00,juvenile,213,186,463723,2871057,Jane's Scenic Dr,,,F,463723,2871057,Central
+289,1,289,E29-BP01-20SEP24,2024-09-20,SEP,2024,female,CSWF Python Genetics: Anterior 2024,H5,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,I7,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,H5,"clear bottom tray, 100 spaces",,,,,,,,,,2024-10-02 00:00:00,adult,230,202,464373,2842702,Pavilion Key,,,F,464373,2842702,Central
+290,1,290,BP03-30JUL25,2025-07-30,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,73.5,64,464483,2871337,SR29,,,F,464483,2871337,Central
+291,1,291,BP04-30JUL25,2025-07-30,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,74.5,65,464507,2871415,SR29,,,F,464507,2871415,Central
+292,1,292,E29-BP01-02JUL24,2024-07-02,JUL,2024,female,,,,CSWF Python Genetics: Posterior 2024,G4,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,hatchling,72,63,465001,2865281,Tamiami Trial,,,F,465001,2865281,Central
+293,1,293,BP01-29MAY24,2024-05-29,MAY,2024,male,CSWF Python Genetics: Anterior 2024,G1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Posterior 2024,G1,"clear bottom tray, 100 spaces",CSWF Python Genetics: Liver 2024,G1,"clear bottom tray, 100 spaces",,,,,,,,,,2024-08-20 00:00:00,juvenile,162,142,465065,2886636,Fakahatchee Strand ,,,F,465065,2886636,Central
+294,1,294,E29-BP03-24JUL25,2025-07-24,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,79.1,69.5,467753,2871857,Wagon Wheel Rd,,,F,467753,2871857,Central
+295,1,295,E29-BP01-03DEC17,2017-12-03,DEC,2017,female,,,,CSWF Genetics: 2017-2018 Liver and Tissue,H8,"clear bottom tray, 100 spaces",NA,NA,NA,CSWF Python Genetics Duplicates: Tissue 2016-2018,H8,"clear bottom tray, 100 spaces",,,,,,,2017-12-08 00:00:00,adult,333,293,468866,2865703,Birdon Rd,,,F,468866,2865703,Central
+296,1,296,E29-BP01-16AUG25,2025-08-16,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,75.2,66,473555,2883691,Turner River Rd,,,F,473555,2883691,Central
+297,1,297,E29-BP01-31MAR25,2025-03-31,,NA,male,,,,,,,,,,,,,,,,,,,,adult,207,182,473557,2882338,"Big Cypress, Turner River rd.",,,F,473557,2882338,Central
+298,1,298,E29-BP01-10DEC24,2024-12-10,,NA,female,,,,,,,,,,,,,,,,,,,,adult,570,514,473586,2879144,Turner River Rd,,,F,473586,2879144,Central
+299,1,299,E29-BP01-17AUG25,2025-08-17,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,75.7,66,473699,2875615,Turner River Rd,,,F,473699,2875615,Central
+300,1,300,E29-BP01-19DEC24,2024-12-19,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,108,95,473700,2863292,Turner River Rd,,,F,473700,2863292,Central
+301,1,301,E29-BP01-09AUG25,2025-08-09,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,74,64.9,473729,2868814,Turner River Rd,,,F,473729,2868814,Central
+302,1,302,EDD-E29-BP02-22JUN22,2022-06-22,JUN,2022,male,,,,NA,NA,NA,LIVER 2022,H2,"clear bottom tray, 100 spaces",,,,TISSUE 2022,G10,"clear bottom tray, 100 spaces",,,,2022-08-02 00:00:00,adult,208,187,476440,2862114,Big Cypress; US-41,,,F,476440,2862114,Central
+303,1,303,E29-BP02-24JUL25,2025-07-24,,NA,female,,,,,,,,,,,,,,,,,,,,adult,293,258,489925,2853515,Loop Rd,,,F,489925,2853515,Central
+304,1,304,E29-BP01-06MAY20,2020-05-06,MAY,2020,male,,,,CSWF Python Genetics: Posterior 2019 and 2020: Hatchlings,D6,"clear bottom tray, 100 spaces",,NA,NA,,,,,,,,,,NA,juvenile,142,124,497178,2859772,Tamiami Trail,,,F,497178,2859772,Central
+305,1,305,E29-BP01-27JAN25,2025-01-27,,NA,male,,,,,,,,,,,,,,,,,,,,adult,356,312,518807,2923669,Rotenberger Wildlife Management Area,,,F,518807,2923669,East
+306,1,306,E29-BP01-06DEC24,2024-12-06,,NA,male,,,,,,,,,,,,,,,,,,,,adult,285,249,520681,2912600,Rotenberger Wildlife Management Area,,,F,520681,2912600,East
+307,1,307,E29-BP01-28DEC24,2024-12-28,,NA,male,,,,,,,,,,,,,,,,,,,,adult,210,182,523400,2844590,Everglades National Park--Shark Valley,,,F,523400,2844590,East
+308,1,308,E29-BP01-10JAN25,2025-01-10,,NA,male,,,,,,,,,,,,,,,,,,,,adult,233,202,550343,2838590,L-30N Trail,,,F,550343,2838590,East
+309,0,309,BP01-25JUN15,2015-06-25,JUN,2015,male,,,,CSWF Python Genetics: Posterior 2012-2015 1/2,A10,"clear bottom tray, 50 spaces",NA,,,CSWF Python Genetics: TISSUE 2012-2016,B3,"clear bottom tray, 100 spaces",,,,,,,NA,adult,,,,,SWFL,,recorded in master database as PTA-BP01-25JUN15,F,,,
+310,0,310,27Jul15.03 PyMo Tail,2015-07-27,JUL,2015,NA,,,,"CSWF Genetics: Tissue 2015-2016: Hatchlings: Jill, Fiona, BP01-07JUL16 clutches and 2016 road crusiing",A1,"clear bottom tray, 50 spaces",NA,,,,,,,,,,,,NA,hatchling,,,,,NA,,not in master database,F,,,
+311,0,311,27Jul15.05 PyMo Tail,2015-07-27,JUL,2015,NA,,,,"CSWF Genetics: Tissue 2015-2016: Hatchlings: Jill, Fiona, BP01-07JUL16 clutches and 2016 road crusiing",A2,"clear bottom tray, 50 spaces",NA,,,,,,,,,,,,NA,hatchling,,,,,NA,,not in master database,F,,,
+312,0,312,27Jul15.06 PyMo Tail,2015-07-27,JUL,2015,NA,,,,"CSWF Genetics: Tissue 2015-2016: Hatchlings: Jill, Fiona, BP01-07JUL16 clutches and 2016 road crusiing",A3,"clear bottom tray, 50 spaces",NA,,,,,,,,,,,,NA,hatchling,,,,,NA,,not in master database,F,,,
+313,0,313,27Jul15.07 PyMo Tail,2015-07-27,JUL,2015,NA,,,,"CSWF Genetics: Tissue 2015-2016: Hatchlings: Jill, Fiona, BP01-07JUL16 clutches and 2016 road crusiing",A4,"clear bottom tray, 50 spaces",NA,,,,,,,,,,,,NA,hatchling,,,,,NA,,not in master database,F,,,
+314,0,314,27Jul15.08 PyMo Tail,2015-07-27,JUL,2015,NA,,,,"CSWF Genetics: Tissue 2015-2016: Hatchlings: Jill, Fiona, BP01-07JUL16 clutches and 2016 road crusiing",A5,"clear bottom tray, 50 spaces",NA,,,,,,,,,,,,NA,hatchling,,,,,NA,,not in master database,F,,,
+315,0,315,27Jul15.09 PyMo Tail,2015-07-27,JUL,2015,NA,,,,"CSWF Genetics: Tissue 2015-2016: Hatchlings: Jill, Fiona, BP01-07JUL16 clutches and 2016 road crusiing",A6,"clear bottom tray, 50 spaces",NA,,,,,,,,,,,,NA,hatchling,,,,,NA,,not in master database,F,,,
+316,0,316,27Jul15.10 PyMo Tail,2015-07-27,JUL,2015,NA,,,,"CSWF Genetics: Tissue 2015-2016: Hatchlings: Jill, Fiona, BP01-07JUL16 clutches and 2016 road crusiing",A7,"clear bottom tray, 50 spaces",NA,,,,,,,,,,,,NA,hatchling,,,,,NA,,not in master database,F,,,
+317,0,317,27Jul15.11 PyMo Tail,2015-07-27,JUL,2015,NA,,,,"CSWF Genetics: Tissue 2015-2016: Hatchlings: Jill, Fiona, BP01-07JUL16 clutches and 2016 road crusiing",A8,"clear bottom tray, 50 spaces",NA,,,,,,,,,,,,NA,hatchling,,,,,NA,,not in master database,F,,,
+318,0,318,27Jul15.12 PyMo Tail,2015-07-27,JUL,2015,NA,,,,"CSWF Genetics: Tissue 2015-2016: Hatchlings: Jill, Fiona, BP01-07JUL16 clutches and 2016 road crusiing",A9,"clear bottom tray, 50 spaces",NA,,,,,,,,,,,,NA,hatchling,,,,,NA,,not in master database,F,,,
+319,0,319,BP01-29JUL17,2017-07-29,JUL,2017,female,,,,CSWF Genetics: Posterior 2017-2018: Hatchling Duplicates,F3,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,NA,,,,,NA,,not in master database,F,,,
+320,0,320,BP01-04AUG17,2017-08-04,AUG,2017,female,,,,CSWF Genetics: Posterior 2017-2018: Hatchling Duplicates,F6,"clear bottom tray, 100 spaces",NA,NA,NA,CSWF Python Genetics Duplicates: Tissue 2016-2018,G5,"clear bottom tray, 100 spaces",,,,,,,NA,NA,,,,,NA,,not in master database,F,,,
+321,0,321,2017-11-15 00:00:00,2017-11-15,NOV,2017,NA,Non-Python Samples,D5,"clear bottom tray, 50 spaces",Non-Python Samples,"D6, D7","clear bottom tray, 50 spaces",,NA,NA,,,,,,,,,,NA,NA,,,,,NA,,"not in master database, boa constrictor probably",F,,,
+322,0,322,BP03-10JUN18,2018-06-10,JUN,2018,female,,,,CSWF Genetics: Posterior 2017-2018: Hatchling Duplicates,A2,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,NA,,,,,NA,,not in master database,F,,,
+323,0,323,BP08-13JUL18,2018-07-13,JUL,2018,male,,,,CSWF Genetics: Posterior 2017-2018: Hatchling Duplicates,C6,"clear bottom tray, 100 spaces",NA,NA,NA,,,,,,,,,,NA,NA,,,,,NA,,not in master database,F,,,
+324,0,324,BP01-06AUG19,2019-08-06,AUG,2019,male,,,,CSWF Python Genetics: Posterior 2019 and 2020: Hatchlings,C4,"clear bottom tray, 100 spaces",,NA,NA,,,,,,,,,,NA,NA,,,,,NA,,not in master database,F,,,
+325,0,325,BP02-08JUN20,2020-06-08,JUN,2020,female,,,,CSWF Python Genetics: Posterior 2019 and 2020: Hatchlings,D7,"clear bottom tray, 100 spaces",,NA,NA,,,,,,,,,,NA,NA,,,,,NA,,not in master database,F,,,
+326,0,326,BP01-04JUL20,2020-07-04,JUL,2020,male,,,,CSWF Python Genetics: Posterior 2019 and 2020: Hatchlings,E6,"clear bottom tray, 100 spaces",,NA,NA,,,,,,,,,,NA,NA,,,,,NA,,not in master database,F,,,
+327,0,327,BP01-03FEB21,2021-02-03,FEB,2021,male,CSWF Python Genetics: Liver and Tissue: 2016-2021,I10,"clear bottom tray, 100 spaces",NA,NA,NA,NA,NA,NA,,,,CSWF Python Genetics Duplicates: Tissue 2018-2023,D6,"clear bottom tray, 100 spaces",,,,NA,NA,,,,,NA,,not in master database,F,,,
+328,0,328,E29-BP01-05MAY22,2022-05-05,MAY,2022,NA,,,,TISSUE 2022 P,E4,,LIVER 2022,F2,"clear bottom tray, 100 spaces",,,,TISSUE 2022,E10,"clear bottom tray, 100 spaces",,,,NA,NA,,,,,NA,,not in master database,F,,,
+329,0,329,EDD-BP02-22JUN22,2022-06-22,JUN,2022,male,,,,NA,NA,NA,NA,NA,NA,,,,,,,,,,NA,NA,,,,,NA,,not in master database,F,,,
+330,0,330,EDD-E29-BP01-04JUL22,2022-07-04,JUL,2022,NA,,,,TISSUE 2022 P,G4,,LIVER 2022,H3,"clear bottom tray, 100 spaces",,,,TISSUE 2022,H1,"clear bottom tray, 100 spaces",,,,NA,NA,,,,,NA,,not in master database,F,,,
+331,0,331,BP02-26JUL22,2022-07-26,JUL,2022,female,NA,NA,NA,CSWF Python Genetics: Liver and Tissue: 2021-2024,B8,"clear bottom tray, 50 spaces",NA,NA,NA,CSWF Python Genetics Duplicates: Tissue 2018-2023,I6,"clear bottom tray, 100 spaces",,,,,,,NA,NA,,,,,NA,,not in master database,F,,,
+332,0,332,E29-BP01-21NOV20,2020-11-21,,NA,NA,,,,,,,,,,,,,,,,,,,,NA,NA,NA,NA,NA,,,,F,,,
+333,1,333,E29-BP01-26OCT21,2021-10-26,,NA,male,,,,,,,,,,,,,,,,,,,,adult,267,244,541643,2912708,L5 N,,,F,541643,2912708,East
+334,1,334,E29-BP02-26OCT21,2021-10-26,,NA,male,,,,,,,,,,,,,,,,,,,,adult,349,305,537085,2912784,STA 3/4,,,F,537085,2912784,East
+335,1,335,E29-BP01-29OCT21,2021-10-29,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,89,84,542949,2824761,Rocky Glades,,,F,542949,2824761,East
+336,1,336,E29-BP02-29OCT21,2021-10-29,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,162,142,545620,2832410,168th,,,F,545620,2832410,East
+337,1,337,E29-BP03-29OCT21,2021-10-29,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,177,155,542700,2831494,Chekika,,,F,542700,2831494,East
+338,0,338,E29-BP04-29OCT21,2021-10-29,,NA,male,,,,,,,,,,,,,,,,,,,,NA,NA,NA,NA,NA,NA,,,F,,,
+339,1,339,E29-BP01-10NOV21,2021-11-10,,NA,female,,,,,,,,,,,,,,,,,,,,adult,363,319,515957,2862508,L28,,,F,515957,2862508,East
+340,1,340,E29-BP01-15NOV21,2021-11-15,,NA,male,,,,,,,,,,,,,,,,,,,,adult,341,298,445339,2882160,L67A,,,F,445339,2882160,West
+341,1,341,E29-BP01-22NOV21,2021-11-22,,NA,female,,,,,,,,,,,,,,,,,,,,adult,192,165,555672,2881885,L33,,,F,555672,2881885,East
+342,1,342,E29-BP01-08DEC21,2021-12-08,,NA,male,,,,,,,,,,,,,,,,,,,,adult,241,210,552900,2881467,L67A,,,F,552900,2881467,East
+343,1,343,E29-BP02-08DEC21,2021-12-08,,NA,male,,,,,,,,,,,,,,,,,,,,adult,295,255,553139,2881561,L67A,,,F,553139,2881561,East
+344,1,344,E29-BP01-24DEC21,2021-12-24,,NA,male,,,,,,,,,,,,,,,,,,,,adult,228,198,544581,2912916,STA 3/4,,,F,544581,2912916,East
+345,1,345,E29-BP02-24DEC21,2021-12-24,,NA,NA,,,,,,,,,,,,,,,,,,,,juvenile,202,177,544674,2870586,L67A,,,F,544674,2870586,East
+346,1,346,E29-BP03-24DEC21,2021-12-24,,NA,NA,,,,,,,,,,,,,,,,,,,,adult,406,356,551797,2881030,L67A,,,F,551797,2881030,East
+347,1,347,E29-BP01-01JAN22,2022-01-01,,NA,male,,,,,,,,,,,,,,,,,,,,adult,248,213,552538,2881317,L67A,,,F,552538,2881317,East
+348,1,348,E29-BP01-08JAN22,2022-01-08,,NA,female,,,,,,,,,,,,,,,,,,,,adult,221,193,545057,2912919,N/A,,,F,545057,2912919,East
+349,1,349,E29-BP02-08JAN22,2022-01-08,,NA,male,,,,,,,,,,,,,,,,,,,,adult,333,290,543590,2912910,N/A,,,F,543590,2912910,East
+350,1,350,E29-BP03-08JAN22,2022-01-08,,NA,female,,,,,,,,,,,,,,,,,,,,adult,352,310,541628,2912890,N/A,,,F,541628,2912890,East
+351,1,351,E29-BP04-08JAN22,2022-01-08,,NA,male,,,,,,,,,,,,,,,,,,,,adult,279,243,543153,2912902,N/A,,,F,543153,2912902,East
+352,1,352,E29-BP01-10JAN22,2022-01-10,,NA,female,,,,,,,,,,,,,,,,,,,,adult,310,271,545294,2912936,N/A,,,F,545294,2912936,East
+353,1,353,E29-BP02-10JAN22,2022-01-10,,NA,female,,,,,,,,,,,,,,,,,,,,adult,267,243,545294,2912936,N/A,,,F,545294,2912936,East
+354,1,354,E29-BP01-12JAN22,2022-01-12,,NA,female,,,,,,,,,,,,,,,,,,,,adult,323,285,537118,2912769,N/A,,,F,537118,2912769,East
+355,1,355,E29-BP02-12JAN22,2022-01-12,,NA,female,,,,,,,,,,,,,,,,,,,,adult,235,206,537241,2913178,N/A,,,F,537241,2913178,East
+356,1,356,E29-BP01-13JAN22,2022-01-13,,NA,male,,,,,,,,,,,,,,,,,,,,adult,NA,NA,543743,2912909,N/A,,,F,543743,2912909,East
+357,1,357,E29-BP01-14JAN22,2022-01-14,,NA,male,,,,,,,,,,,,,,,,,,,,adult,230,200,550971,2801211,C110,,,F,550971,2801211,East
+358,1,358,E29-BP01-15JAN22,2022-01-15,,NA,female,,,,,,,,,,,,,,,,,,,,adult,353,311,548097,2875805,L67 Spoil Isle,,,F,548097,2875805,East
+359,1,359,E29-BP01-17JAN22,2022-01-17,,NA,male,,,,,,,,,,,,,,,,,,,,adult,293,254,537188,2913186,L5 Lake,,,F,537188,2913186,East
+360,1,360,E29-BP01-19JAN22,2022-01-19,,NA,female,,,,,,,,,,,,,,,,,,,,adult,358,318,536252,2914134,Holey Lands,,,F,536252,2914134,East
+361,1,361,E29-BP02-19JAN22,2022-01-19,,NA,male,,,,,,,,,,,,,,,,,,,,adult,324,282,536252,2914290,Holey Lands,,,F,536252,2914290,East
+362,1,362,E29-BP03-19JAN22,2022-01-19,,NA,female,,,,,,,,,,,,,,,,,,,,adult,351,312,543669,2912908,STA 3/4,,,F,543669,2912908,East
+363,1,363,E29-BP04-19JAN22,2022-01-19,,NA,female,,,,,,,,,,,,,,,,,,,,adult,312,275,544681,2912916,STA 3/4,,,F,544681,2912916,East
+364,1,364,E29-BP05-19JAN22,2022-01-19,,NA,male,,,,,,,,,,,,,,,,,,,,adult,289,252,544730,2912917,STA 3/4,,,F,544730,2912917,East
+365,1,365,E29-BP01-20JAN22,2022-01-20,,NA,female,,,,,,,,,,,,,,,,,,,,adult,334,294,536255,2914257,Holey Lands,,,F,536255,2914257,East
+366,1,366,E29-BP02-20JAN22,2022-01-20,,NA,female,,,,,,,,,,,,,,,,,,,,adult,319,278,511830,2912659,Rotenberger,,,F,511830,2912659,East
+367,1,367,E29-BP01-27JAN22,2022-01-27,,NA,female,,,,,,,,,,,,,,,,,,,,adult,301,267,541251,2912892,STA 3/4,,,F,541251,2912892,East
+368,1,368,E29-BP02-27JAN22,2022-01-27,,NA,male,,,,,,,,,,,,,,,,,,,,adult,348,304,536255,2914247,Holey Lands,,,F,536255,2914247,East
+369,1,369,E29-BP03-27JAN22,2022-01-27,,NA,male,,,,,,,,,,,,,,,,,,,,adult,233,202,536264,2913965,Holey Lands,,,F,536264,2913965,East
+370,1,370,E29-BP01-30JAN22,2022-01-30,,NA,female,,,,,,,,,,,,,,,,,,,,adult,300,294,536260,2915268,Holey Lands,,,F,536260,2915268,East
+371,1,371,E29-BP01-04FEB22,2022-02-04,,NA,female,,,,,,,,,,,,,,,,,,,,adult,303,271,545377,2912931,STA 3/4,,,F,545377,2912931,East
+372,1,372,E29-BP01-06FEB22,2022-02-06,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,132,116,540581,2912831,STA 3/4,,,F,540581,2912831,East
+373,1,373,E29-BP02-06FEB22,2022-02-06,,NA,female,,,,,,,,,,,,,,,,,,,,adult,370,328,542054,2912841,STA 3/4,,,F,542054,2912841,East
+374,1,374,E29-BP01-08FEB22,2022-02-08,,NA,female,,,,,,,,,,,,,,,,,,,,adult,414.02,368.3,523558,2910873,Miami Canal,,,F,523558,2910873,East
+375,1,375,E29-BP01-14FEB22,2022-02-14,,NA,female,,,,,,,,,,,,,,,,,,,,adult,253,221,537930,2912810,STA 3/4,,,F,537930,2912810,East
+376,1,376,E29-BP02-14FEB22,2022-02-14,,NA,female,,,,,,,,,,,,,,,,,,,,adult,308,270,538927,2912813,STA 3/4,,,F,538927,2912813,East
+377,1,377,E29-BP03-14FEB22,2022-02-14,,NA,female,,,,,,,,,,,,,,,,,,,,adult,405,357,537793,2912816,STA 3/4,,,F,537793,2912816,East
+378,1,378,E29-BP01-16FEB22,2022-02-16,,NA,male,,,,,,,,,,,,,,,,,,,,adult,350,309,472635,2904871,Miami Canal,,,F,472635,2904871,Central
+379,1,379,E29-BP02-16FEB22,2022-02-16,,NA,male,,,,,,,,,,,,,,,,,,,,adult,695,348,473737,2907000,Miami Canal,,,F,473737,2907000,Central
+380,1,380,E29-BP03-16FEB22,2022-02-16,,NA,female,,,,,,,,,,,,,,,,,,,,adult,403,356,473738,2907000,Miami Canal,,,F,473738,2907000,Central
+381,1,381,E29-BP04-16FEB22,2022-02-16,,NA,female,,,,,,,,,,,,,,,,,,,,adult,378,335,474443,2908023,Miami Canal,,,F,474443,2908023,Central
+382,1,382,E29-BP01-18FEB22,2022-02-18,,NA,male,,,,,,,,,,,,,,,,,,,,adult,345.44,302.26,522794,2912039,Miami Canal,,,F,522794,2912039,East
+383,1,383,E29-BP02-18FEB22,2022-02-18,,NA,female,,,,,,,,,,,,,,,,,,,,adult,335.28,297.18,523049,2911667,Miami Canal,,,F,523049,2911667,East
+384,1,384,E29-BP03-18FEB22,2022-02-18,,NA,male,,,,,,,,,,,,,,,,,,,,adult,330.2,289.56,523512,2910984,Miami Canal,,,F,523512,2910984,East
+385,1,385,E29-BP04-18FEB22,2022-02-18,,NA,female,,,,,,,,,,,,,,,,,,,,adult,403.86,350.52,522785,2911984,Miami Canal,,,F,522785,2911984,East
+386,1,386,E29-BP05-18FEB22,2022-02-18,,NA,male,,,,,,,,,,,,,,,,,,,,adult,313.69,276.86,523513,2910985,Miami Canal,,,F,523513,2910985,East
+387,1,387,E29-BP01-20FEB22,2022-02-20,,NA,female,,,,,,,,,,,,,,,,,,,,adult,419.1,378.46,525368,2908241,Miami Canal,,,F,525368,2908241,East
+388,1,388,E29-BP02-20FEB22,2022-02-20,,NA,female,,,,,,,,,,,,,,,,,,,,adult,358.14,314.96,522828,2911986,Miami Canal,,,F,522828,2911986,East
+389,1,389,E29-BP03-20FEB22,2022-02-20,,NA,male,,,,,,,,,,,,,,,,,,,,adult,274.32,238.76,522818,2912003,Miami Canal,,,F,522818,2912003,East
+390,1,390,E29-BP04-20FEB22,2022-02-20,,NA,male,,,,,,,,,,,,,,,,,,,,adult,419.1,370.84,522818,2912004,Miami Canal,,,F,522818,2912004,East
+391,1,391,E29-BP01-21FEB22,2022-02-21,,NA,female,,,,,,,,,,,,,,,,,,,,adult ,381,338,472993,2905440,Miami Canal,,,F,472993,2905440,Central
+392,1,392,E29-BP02-21FEB22,2022-02-21,,NA,female,,,,,,,,,,,,,,,,,,,,adult,391,350,472993,2905438,Miami Canal,,,F,472993,2905438,Central
+393,1,393,E29-BP03-21FEB22,2022-02-21,,NA,female,,,,,,,,,,,,,,,,,,,,adult,368,332,470366,2901647,Miami Canal,,,F,470366,2901647,Central
+394,1,394,E29-BP01-10MAR22,2022-03-01,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,223,197,456060,2912729,L5,,,F,456060,2912729,West
+395,1,395,E29-BP01-03MAR22,2022-03-03,,NA,male,,,,,,,,,,,,,,,,,,,,adult,285,249,448983,2879967,L67A,,,F,448983,2879967,West
+396,1,396,E29-BP01-23MAR22,2022-03-23,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,168,148,474354,2849339,US41,,,F,474354,2849339,Central
+397,1,397,E29-BP01-24MAR22,2022-03-24,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,141,124,476317,2849327,US41,,,F,476317,2849327,Central
+398,1,398,E29-BP02-24MAR22,2022-03-24,,NA,male,,,,,,,,,,,,,,,,,,,,adult,227,198,474394,2849335,US41,,,F,474394,2849335,Central
+399,1,399,E29-BP03-24MAR22,2022-03-24,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,189,166,471211,2849345,US41,,,F,471211,2849345,Central
+400,1,400,E29-BP01-28MAR22,2022-03-28,,NA,male,,,,,,,,,,,,,,,,,,,,adult,271,237,466267,2854567,L67A Spoil Isle,,,F,466267,2854567,Central
+401,1,401,E29-BP01-29MAR22,2022-03-29,,NA,male,,,,,,,,,,,,,,,,,,,,adult,305,272,464548,2802037,ENP ,,,F,464548,2802037,East
+402,1,402,E29-BP02-31MAR22,2022-03-31,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,191,167,475635,2849332,US41,,,F,475635,2849332,Central
+403,1,403,E29-BP01-03APR22,2022-04-03,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,208,183,473790,2849339,US41,,,F,473790,2849339,Central
+404,1,404,E29-BP01-05APR22,2022-04-05,,NA,female,,,,,,,,,,,,,,,,,,,,adult,471,414,444319,2880439,L33,,,F,444319,2880439,West
+405,1,405,E29-BP02-05APR22,2022-04-05,,NA,female,,,,,,,,,,,,,,,,,,,,adult,209,181,444291,2879606,L33,,,F,444291,2879606,West
+406,1,406,E29-BP03-05APR22,2022-04-05,,NA,male,,,,,,,,,,,,,,,,,,,,adult,205,179,471555,2849347,US41,,,F,471555,2849347,Central
+407,1,407,E29-BP04-05APR22,2022-04-05,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,188,184,473831,2849340,US41,,,F,473831,2849340,Central
+408,1,408,E29-BP01-16APR22,2022-04-16,,NA,female,,,,,,,,,,,,,,,,,,,,adult,324,285,555980,2870853,L33,,,F,555980,2870853,East
+409,1,409,E29-BP01-01MAY22,2022-05-01,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,171,150,524985,2849339,US41,,,F,524985,2849339,East
+410,1,410,E29-BP02-01MAY22,2022-05-01,,NA,male,,,,,,,,,,,,,,,,,,,,adult,218,190,527088,2849341,US41,,,F,527088,2849341,East
+411,1,411,E29-BP03-01MAY22,2022-05-01,,NA,female,,,,,,,,,,,,,,,,,,,,adult,235,208,527452,2849348,US41,,,F,527452,2849348,East
+412,0,412,E29-BP09-01MAY22,2022-05-01,,NA,male,,,,,,,,,,,,,,,,,,,,NA,NA,NA,NA,NA,NA,,,F,,,
+413,1,413,E29-BP01-02MAY22,2022-05-02,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,177,156,526960,2849337,US41,,,F,526960,2849337,East
+414,1,414,E29-BP01-15MAY22,2022-05-15,,NA,female,,,,,,,,,,,,,,,,,,,,adult,248,219,529030,2849346,US41,,,F,529030,2849346,East
+415,1,415,E29-BP01-16MAY22,2022-05-16,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,122,106,558430,2887927,Weston,,,F,558430,2887927,East
+416,1,416,E29-BP01-01JUN22,2022-06-01,,NA,female,,,,,,,,,,,,,,,,,,,,adult,286,254,514958,2855795,L28,,,F,514958,2855795,East
+417,1,417,E29-BP01-02JUN22,2022-06-02,,NA,male,,,,,,,,,,,,,,,,,,,,adult,299,259,445134,2872687,US41 Collier,,,F,445134,2872687,West
+418,1,418,E29-BP01-08JUN22,2022-06-08,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,186,164,445098,2864057,L28,,,F,445098,2864057,West
+419,1,419,E29-BP01-09JUN22,2022-06-09,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,189,165,545269,2832401,ENP Chekika,,,F,545269,2832401,East
+420,1,420,E29-BP01-12JUN22,2022-06-12,,NA,female,,,,,,,,,,,,,,,,,,,,adult,500,462,534543,2811157,ENP,,,F,534543,2811157,East
+421,1,421,E29-BP01-15JUN22,2022-06-15,,NA,male,,,,,,,,,,,,,,,,,,,,adult,206,180,543486,2809343,9336 Rd,,,F,543486,2809343,East
+422,1,422,E29-BP01-16JUN22,2022-06-16,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,115,102,506596,2848292,Loop Rd,,,F,506596,2848292,East
+423,1,423,E29-BP01-17JUN22,2022-06-17,,NA,male,,,,,,,,,,,,,,,,,,,,adult,247,216,511421,2849255,Loop Rd,,,F,511421,2849255,East
+424,1,424,E29-BP01-18JUN22,2022-06-18,,NA,female,,,,,,,,,,,,,,,,,,,,adult,338,297,554162,2884004,L68,,,F,554162,2884004,East
+425,1,425,E29-BP02-18JUN22,2022-06-18,,NA,male,,,,,,,,,,,,,,,,,,,,adult,214,186,554082,2886337,L68,,,F,554082,2886337,East
+426,1,426,E29-BP01-20JUN22,2022-06-20,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,192,169,554146,2884486,L68,,,F,554146,2884486,East
+427,1,427,E29-BP01-23JUN22,2022-06-23,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,162,142,528688,2813297,ENP,,,F,528688,2813297,East
+428,1,428,E29-BP02-23JUN22,2022-06-23,,NA,female,,,,,,,,,,,,,,,,,,,,adult,334,294,516645,2849922,US41 BICY,,,F,516645,2849922,East
+429,1,429,E29-BP03-23JUN22,2022-06-23,,NA,male,,,,,,,,,,,,,,,,,,,,adult,200,175,519625,2849324,US41,,,F,519625,2849324,East
+430,1,430,E29-BP01-24JUN22,2022-06-24,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,208,183,515299,2857504,L28,,,F,515299,2857504,East
+431,1,431,E29-BP01-27JUN22,2022-06-27,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,197,172,516167,2863263,L28,,,F,516167,2863263,East
+432,1,432,E29-BP01-28JUN22,2022-06-28,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,165,144,555022,2895294,US27 / L35,,,F,555022,2895294,East
+433,0,433,E29-BP02-29JUN22,2022-06-29,,NA,female,,,,,,,,,,,,,,,,,,,,NA,NA,NA,NA,NA,NA,,,F,,,
+434,1,434,E29-BP01-30JUN22,2022-06-30,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,155,126,554046,2887329,L68,,,F,554046,2887329,East
+435,1,435,E29-BP01-17JUL22,2022-07-17,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,73.6,64.1,543224,2912722,L5,,,F,543224,2912722,East
+436,1,436,E29-BP01-18JUL22,2022-07-18,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,140,123,542568,2834994,Chekika,,,F,542568,2834994,East
+437,1,437,E29-BP01-19JUL22,2022-07-19,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,71,64.7,522083,2811045,ENP,,,F,522083,2811045,East
+438,1,438,E29-BP01-26JUL22,2022-07-26,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,73,64,542043,2912721,L5,,,F,542043,2912721,East
+439,1,439,E29-BP02-26JUL22,2022-07-26,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,71,62,542404,2912720,L5,,,F,542404,2912720,East
+440,0,440,E29-BP01-28JUL22,2022-07-28,,NA,female,,,,,,,,,,,,,,,,,,,,NA,NA,NA,NA,NA,NA,,,F,,,
+441,1,441,E29-BP01-02AUG22,2022-08-02,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,212,187,545299,2912845,STA 3/4,,,F,545299,2912845,East
+442,1,442,E29-BP01-03AUG22,2022-08-03,,NA,female,,,,,,,,,,,,,,,,,,,,adult,242,212,564730,2824582,Black Point,,,F,564730,2824582,East
+443,1,443,E29-BP01-04AUG22,2022-08-04,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,214,188,514922,2788748,ENP,,,F,514922,2788748,East
+444,1,444,E29-BP01-05AUG22,2022-08-05,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,160,142,556666,2814897,Kets Gate,,,F,556666,2814897,East
+445,1,445,E29-BP01-09AUG22,2022-08-09,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,77,67,521196,2809742,ENP,,,F,521196,2809742,East
+446,1,446,E29-BP01-07SEP22,2022-09-07,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,226,198,547362,2829380,Rocky Glades,,,F,547362,2829380,East
+447,1,447,E29-BP02-07SEP22,2022-09-07,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,175,153.5,515576,2860115,L28,,,F,515576,2860115,East
+448,1,448,E29-BP01-14SEP22,2022-09-14,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,80.6,71.1,543478,2816556,Rocky Glades,,,F,543478,2816556,East
+449,1,449,E29-BP02-14SEP22,2022-09-14,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,99,87,543475,2816908,Rocky Glades,,,F,543475,2816908,East
+450,1,450,E29-BP01-20SEP22,2022-09-20,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,81,72,564458,2811200,L31E,,,F,564458,2811200,East
+451,1,451,E29-BP01-21SEP22,2022-09-21,,NA,female,,,,,,,,,,,,,,,,,,,,adult,245,215,564556,2811504,L31E,,,F,564556,2811504,East
+452,1,452,E29-BP01-25SEP22,2022-09-25,,NA,male,,,,,,,,,,,,,,,,,,,,adult,357,316.2,542581,2912720,L5,,,F,542581,2912720,East
+453,1,453,E29-BP01-24OCT22,2022-10-24,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,196.8,171.4,514848,2862114,L28,,,F,514848,2862114,East
+454,1,454,E29-BP02-24OCT22,2022-10-24,,NA,male,,,,,,,,,,,,,,,,,,,,adult,270.5,234.9,516170,2864884,L28,,,F,516170,2864884,East
+455,1,455,E29-BP01-25OCT22,2022-10-25,,NA,female,,,,,,,,,,,,,,,,,,,,adult,209.5,181.5,514901,2851916,L28,,,F,514901,2851916,East
+456,1,456,E29-BP01-15NOV22,2022-11-15,,NA,male,,,,,,,,,,,,,,,,,,,,adult,332,290,540240,2912697,L5,,,F,540240,2912697,East
+457,1,457,E29-BP01-13DEC22,2022-12-13,,NA,male,,,,,,,,,,,,,,,,,,,,adult,260.3,228.6,551038,2803032,C110,,,F,551038,2803032,East
+458,0,458,E29-BP01-21DEC22,2022-12-21,,NA,NA,,,,,,,,,,,,,,,,,,,,NA,NA,NA,NA,NA,NA,,,F,,,
+459,1,459,E29-BP01-10JUL23,2023-07-10,,NA,female,,,,,,,,,,,,,,,,,,,,adult,291,255.6,513168,2853654,NA,,,F,513168,2853654,East
+460,1,460,E29-BP02-10JUL23,2023-07-10,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,151,132,514260,2852496,NA,,,F,514260,2852496,East
+461,1,461,E29-BP01-11JUL23,2023-07-11,,NA,male,,,,,,,,,,,,,,,,,,,,adult,207,180,527544,2849340,NA,,,F,527544,2849340,East
+462,1,462,E29-BP01-16JUL23,2023-07-16,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,68.5,59.6,468897,2869427,Birdon Rd,,,F,468897,2869427,Central
+463,1,463,E29-BP02-16JUL23,2023-07-16,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,125.9,114,449599,2871370,US41/Faka,,,F,449599,2871370,West
+464,1,464,E29-BP01-17JUL23,2023-07-17,,NA,male,,,,,,,,,,,,,,,,,,,,adult,209.5,182,468900,2864803,Birdon Rd,,,F,468900,2864803,Central
+465,1,465,E29-BP01-18JUL23,2023-07-18,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,211,184,532222,2849355,Shark Valley,,,F,532222,2849355,East
+466,1,466,E29-BP01-19JUL23,2023-07-19,,NA,male,,,,,,,,,,,,,,,,,,,,adult,208,189,544180,2823105,Rocky Glades,,,F,544180,2823105,East
+467,1,467,E29-BP02-19JUL23,2023-07-19,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,213,186.5,544154,2825404,Rocky Glades,,,F,544154,2825404,East
+468,1,468,E29-BP02-20JUL23,2023-07-20,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,69,62.2,561403,2814691,Turkey Point,,,F,561403,2814691,East
+469,1,469,E29-BP01-21JUL23,2023-07-21,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,68.5,61,463593,2866057,US41/SR29,,,F,463593,2866057,Central
+470,1,470,E29-BP02-21JUL23,2023-07-21,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,68.5,61,463258,2865959,US41/SR29,,,F,463258,2865959,Central
+471,1,471,E29-BP01-28JUL23,2023-07-28,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,177,157.5,553982,2889190,L68A,,,F,553982,2889190,East
+472,1,472,E29-BP01-30JUL23,2023-07-30,,NA,male,,,,,,,,,,,,,,,,,,,,adult,250,217,555247,2882391,L67A,,,F,555247,2882391,East
+473,1,473,E29-BP01-01AUG23,2023-08-01,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,167.6,147.9,532333,2849357,US41,,,F,532333,2849357,East
+474,1,474,E29-BP02-01AUG23,2023-08-01,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,168.9,149.2,525388,2849333,US41,,,F,525388,2849333,East
+475,1,475,E29-BP03-01AUG23,2023-08-01,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,156.2,137.7,515307,2857727,L-28,,,F,515307,2857727,East
+476,1,476,E29-BP02-02AUG23,2023-08-02,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,69.2,60.3,465525,2884305,US-29,,,F,465525,2884305,Central
+477,1,477,E29-BP01-03AUG23,2023-08-03,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,71.7,62.8,543705,2809447,9336,,,F,543705,2809447,East
+478,1,478,E29-BP01-07AUG23,2023-08-07,,NA,male,,,,,,,,,,,,,,,,,,,,adult,235,204,518360,2791070,ENP,,,F,518360,2791070,East
+479,1,479,E29-BP02-07AUG23,2023-08-07,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,193.5,169.5,517010,2790166,ENP,,,F,517010,2790166,East
+480,1,480,E29-BP01-09AUG23,2023-08-09,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,227.3,199.39,519444,2791790,ENP,,,F,519444,2791790,East
+481,1,481,E29-BP01-10AUG23,2023-08-10,,NA,male,,,,,,,,,,,,,,,,,,,,adult,213,187.3,517152,2790260,ENP,,,F,517152,2790260,East
+482,1,482,E29-BP01-12AUG23,2023-08-12,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,160.6,139.7,524151,2841659,Shark Valley,,,F,524151,2841659,East
+483,1,483,E29-BP01-13AUG23,2023-08-13,,NA,male,,,,,,,,,,,,,,,,,,,,adult,206.3,179.7,520302,2792924,ENP,,,F,520302,2792924,East
+484,1,484,E29-BP01-14AUG23,2023-08-14,,NA,female,,,,,,,,,,,,,,,,,,,,adult,231.7,203,515915,2789417,ENP,,,F,515915,2789417,East
+485,1,485,E29-BP01-18AUG23,2023-08-18,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,79.3,67.9,543878,2809533,9336,,,F,543878,2809533,East
+486,1,486,E29-BP01-23AUG23,2023-08-23,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,212.7,187.3,529738,2849350,US41,,,F,529738,2849350,East
+487,1,487,E29-BP01-06SEP23,2023-09-06,,NA,male,,,,,,,,,,,,,,,,,,,,adult,200,175.8,525705,2849336,US41,,,F,525705,2849336,East
+488,1,488,E29-BP02-06SEP23,2023-09-06,,NA,male,,,,,,,,,,,,,,,,,,,,adult,260,229,527566,2849344,US41,,,F,527566,2849344,East
+489,1,489,E29-BP01-07SEP23,2023-09-07,,NA,male,,,,,,,,,,,,,,,,,,,,adult,293.3,256.5,527658,2849342,US41,,,F,527658,2849342,East
+490,1,490,E29-BP01-09SEP23,2023-09-09,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,178.3,156.8,530651,2849355,US41,,,F,530651,2849355,East
+491,1,491,E29-BP01-11SEP23,2023-09-11,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,168,147.3,523455,2849328,US41,,,F,523455,2849328,East
+492,1,492,E29-BP02-11SEP23,2023-09-11,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,165,144,529423,2849345,US41,,,F,529423,2849345,East
+493,1,493,E29-BP03-11SEP23,2023-09-11,,NA,female,,,,,,,,,,,,,,,,,,,,adult,255.2,224,527508,2849347,US41,,,F,527508,2849347,East
+494,1,494,E29-BP01-12SEP23,2023-09-12,,NA,male,,,,,,,,,,,,,,,,,,,,adult,217,188.5,477039,2862046,BICY,,,F,477039,2862046,Central
+495,1,495,E29-BP01-27SEP23,2023-09-27,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,166.3,146,476620,2862095,BICY,,,F,476620,2862095,Central
+496,1,496,E29-BP02-27SEP23,2023-09-27,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,181.6,160.6,487166,2860900,US41/BICY,,,F,487166,2860900,Central
+497,1,497,E29-BP01-02OCT23,2023-10-02,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,198.1,171.4,524105,2844361,Shark Valley,,,F,524105,2844361,East
+498,1,498,E29-BP01-04OCT23,2023-10-04,,NA,male,,,,,,,,,,,,,,,,,,,,adult,260.9,231.1,526992,2849344,US41,,,F,526992,2849344,East
+499,1,499,E29-BP02-04OCT23,2023-10-04,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,101.6,88.9,491058,2860466,BICY,,,F,491058,2860466,Central
+500,1,500,E29-BP03-04OCT23,2023-10-04,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,165.6,145.2,523215,2849328,US41,,,F,523215,2849328,East
+501,1,501,E29-BP01-09OCT23,2023-10-09,,NA,male,,,,,,,,,,,,,,,,,,,,adult,212,185.4,529602,2849354,US41,,,F,529602,2849354,East
+502,1,502,E29-BP01-10OCT23,2023-10-10,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,175.2,153.6,525344,2849337,US41,,,F,525344,2849337,East
+503,1,503,E29-BP01-07NOV23,2023-11-07,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,194.8,171.4,526381,2849341,NA,,,F,526381,2849341,East
+504,1,504,E29-BP01-08NOV23,2023-11-08,,NA,male,,,,,,,,,,,,,,,,,,,,adult,209.5,184.6,528394,2849347,NA,,,F,528394,2849347,East
+505,1,505,E29-BP01-22NOV23,2023-11-22,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,95.2,92.3,542619,2833665,CHEKIKA,,,F,542619,2833665,East
+506,1,506,E29-BP02-22NOV23,2023-11-22,,NA,male,,,,,,,,,,,,,,,,,,,,adult,273.4,237.5,546535,2831200,ROCKY GLADES,,,F,546535,2831200,East
+507,1,507,E29-BP03-22NOV23,2023-11-22,,NA,female,,,,,,,,,,,,,,,,,,,,adult,242.5,212.6,542547,2835695,CHEKIKA,,,F,542547,2835695,East
+508,1,508,E29-BP01-24NOV23,2023-11-24,,NA,male,,,,,,,,,,,,,,,,,,,,adult,232.4,204.4,547803,2831314,ROCKY GLADES,,,F,547803,2831314,East
+509,1,509,E29-BP01-25NOV23,2023-11-25,,NA,male,,,,,,,,,,,,,,,,,,,,adult,248.9,217.1,543014,2823969,ROCKY GLADES,,,F,543014,2823969,East
+510,1,510,E29-BP01-30NOV23,2023-11-30,,NA,female,,,,,,,,,,,,,,,,,,,,adult,332.1,294.64,541047,2912885,STA 3/4,,,F,541047,2912885,East
+511,1,511,E29-BP02-30NOV23,2023-11-30,,NA,female,,,,,,,,,,,,,,,,,,,,adult,344.17,307.34,536390,2915985,STA 3/4,,,F,536390,2915985,East
+512,1,512,E29-BP01-05DEC23,2023-12-05,,NA,male,,,,,,,,,,,,,,,,,,,,adult,233.6,203.8,536311,2912907,HOLEYLAND,,,F,536311,2912907,East
+513,1,513,E29-BP01-23DEC23,2023-12-23,,NA,male,,,,,,,,,,,,,,,,,,,,adult,232.4,202,543795,2869425,L67 ISLANDS,,,F,543795,2869425,East
+514,1,514,E29-BP01-31DEC23,2023-12-31,,NA,male,,,,,,,,,,,,,,,,,,,,adult,302.2,279.4,551038,2802988,C-110,,,F,551038,2802988,East
+515,1,515,E29-BP01-01JAN24,2024-01-01,,NA,male,,,,,,,,,,,,,,,,,,,,adult,248.9,215.9,537358,2805308,ENP,,,F,537358,2805308,East
+516,1,516,E29-BP01-06APR24,2024-04-06,,NA,female,,,,,,,,,,,,,,,,,,,,adult,275.6,240,537703,2912625,L5 F. TAYLOR,,,F,537703,2912625,East
+517,1,517,E29-BP01-05MAY24,2024-05-05,,NA,male,,,,,,,,,,,,,,,,,,,,adult,137,120.6,509148,2783700,ENP,,,F,509148,2783700,East
+518,1,518,E29-BP01-13MAY24,2024-05-13,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,199,173.3,516350,2873633,NA,,,F,516350,2873633,East
+519,1,519,E29-BP01-16MAY24,2024-05-16,,NA,male,,,,,,,,,,,,,,,,,,,,adult,199,173.3,523721,2849330,US 41,,,F,523721,2849330,East
+520,1,520,E29-BP01-22MAY24,2024-05-22,,NA,female,,,,,,,,,,,,,,,,,,,,NA,NA,NA,523378,2849320,US41,,,F,523378,2849320,East
+521,1,521,E29-BP01-14JUN24,2024-06-14,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,195.5,170.1,523980,2849331,US 41,,,F,523980,2849331,East
+522,1,522,E29-BP01-16JUN24,2024-06-16,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,188.5,165.1,520304,2795796,ENP,,,F,520304,2795796,East
+523,1,523,E29-BP01-17JUN24,2024-06-17,,NA,male,,,,,,,,,,,,,,,,,,,,adult,201.9,176.5,529198,2849348,US 41,,,F,529198,2849348,East
+524,1,524,E29-BP02-27JUN24,2024-06-27,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,198,174,482231,2861458,BICY,,,F,482231,2861458,Central
+525,1,525,E29-BP01-30JUN24,2024-06-30,,NA,male,,,,,,,,,,,,,,,,,,,,adult,203.7,179,520294,2795447,ENP,,,F,520294,2795447,East
+526,1,526,E29-BP04-08JUL24,2024-07-08,,NA,female,,,,,,,,,,,,,,,,,,,,juvenile,150,131.3,484478,2861258,BICY,,,F,484478,2861258,Central
+527,1,527,E29-BP01-09JUL24,2024-07-09,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,196.8,170.6,532294,2849359,US 41,,,F,532294,2849359,East
+528,1,528,E29-BP02-09JUL24,2024-07-09,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,189.2,167.6,519752,2849314,US 41,,,F,519752,2849314,East
+529,1,529,E29-BP01-11JUL24,2024-07-11,,NA,female,,,,,,,,,,,,,,,,,,,,adult,260.8,229.8,546782,2828546,Rocky Glades,,,F,546782,2828546,East
+530,1,530,E29-BP01-23JUL24,2024-07-23,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,158,154.2,527616,2849343,US 41,,,F,527616,2849343,East
+531,1,531,E29-BP02-30JUL24,2024-07-30,,NA,male,,,,,,,,,,,,,,,,,,,,juvenile,160,140.2,516294,2866391,L28,,,F,516294,2866391,East
+532,1,532,E29-BP01-08AUG24,2024-08-08,,NA,male,,,,,,,,,,,,,,,,,,,,adult,265.4,234.9,523970,2843075,SV,,,F,523970,2843075,East
+533,1,533,E29-BP01-09AUG24,2024-08-09,,NA,male,,,,,,,,,,,,,,,,,,,,hatchling,65,60.9,524019,2839473,SV,,,F,524019,2839473,East
+534,1,534,E29-BP02-09AUG24,2024-08-09,,NA,female,,,,,,,,,,,,,,,,,,,,adult,281.9,247.6,523926,2842021,SV,,,F,523926,2842021,East
+535,1,535,E29-BP01-14AUG24,2024-08-14,,NA,female,,,,,,,,,,,,,,,,,,,,adult,267.2,236.2,527147,2849341,US 41,,,F,527147,2849341,East
+536,1,536,E29-BP01-22AUG24,2024-08-22,,NA,female,,,,,,,,,,,,,,,,,,,,adult,239.2,209.5,513384,2787724,ENP,,,F,513384,2787724,East
+537,1,537,E29-BP02-05SEP24,2024-09-05,,NA,male,,,,,,,,,,,,,,,,,,,,adult,198.6,173.9,474671,2862803,US 41 BICY,,,F,474671,2862803,Central
+538,1,538,E29-BP01-19SEP24,2024-09-19,,NA,male,,,,,,,,,,,,,,,,,,,,adult,226,196.8,546585,2828351,Rockly Glades,,,F,546585,2828351,East
+539,1,539,E29-BP01-27SEP24,2024-09-27,,NA,female,,,,,,,,,,,,,,,,,,,,adult,266.7,234.9,531592,2849354,US41,,,F,531592,2849354,East
+540,1,540,E29-BP01-10OCT24,2024-10-10,,NA,female,,,,,,,,,,,,,,,,,,,,adult,163,143.5,526936,2849344,US41,,,F,526936,2849344,East
+541,1,541,E29-BP01-04NOV24,2024-11-04,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,80,69.8,544176,2823550,Rocky Glades,,,F,544176,2823550,East
+542,1,542,E29-BP01-05DEC24,2024-12-05,,NA,male,,,,,,,,,,,,,,,,,,,,adult,229.8,200.6,537213,2805061,ENP,,,F,537213,2805061,East
+543,1,543,E29-BP02-05DEC24,2024-12-05,,NA,male,,,,,,,,,,,,,,,,,,,,adult,255.2,222.2,536555,2803937,ENP,,,F,536555,2803937,East
+544,1,544,E29-BP03-05DEC24,2024-12-05,,NA,male,,,,,,,,,,,,,,,,,,,,adult,257.8,224.7,537195,2805025,ENP,,,F,537195,2805025,East
+545,1,545,E29-BP01-13DEC24,2024-12-13,,NA,male,,,,,,,,,,,,,,,,,,,,adult,252.7,220.2,536829,2804407,ENP,,,F,536829,2804407,East
+546,1,546,E29-BP02-13DEC24,2024-12-13,,NA,male,,,,,,,,,,,,,,,,,,,,adult,250.1,218.4,537149,2804947,ENP,,,F,537149,2804947,East
+547,1,547,E29-BP03-13DEC24,2024-12-13,,NA,male,,,,,,,,,,,,,,,,,,,,adult,225.3,196.8,537199,2805036,ENP,,,F,537199,2805036,East
+548,1,548,E29-BP01-14DEC24,2024-12-14,,NA,male,,,,,,,,,,,,,,,,,,,,adult,260.3,225.3,548370,2806508,Southern Glades,,,F,548370,2806508,East
+549,1,549,E29-BP01-21DEC24,2024-12-21,,NA,male,,,,,,,,,,,,,,,,,,,,adult,335.2,292.1,540018,2912654,F. Taylor,,,F,540018,2912654,East
+550,1,550,E29-BP02-21DEC24,2024-12-21,,NA,male,,,,,,,,,,,,,,,,,,,,adult,304.8,267.97,537582,2912633,F. Taylor,,,F,537582,2912633,East
+551,1,551,E29-BP03-21DEC24,2024-12-21,,NA,male,,,,,,,,,,,,,,,,,,,,adult,319.2,279.4,537582,2912633,F. Taylor,,,F,537582,2912633,East
+552,1,552,E29-BP01-24DEC24,2024-12-24,,NA,male,,,,,,,,,,,,,,,,,,,,adult,215.9,185.4,555636,2884333,L37,,,F,555636,2884333,East
+553,1,553,E29-BP01-26DEC24,2024-12-26,,NA,female,,,,,,,,,,,,,,,,,,,,adult,321.3,289.5,555667,2883343,L37,,,F,555667,2883343,East
+554,1,554,E29-BP02-26DEC24,2024-12-26,,NA,male,,,,,,,,,,,,,,,,,,,,adult,245.1,212,555667,2883343,L37,,,F,555667,2883343,East
+555,1,555,E29-BP03-26DEC24,2024-12-26,,NA,male,,,,,,,,,,,,,,,,,,,,adult,289.5,252.7,555630,2884336,L37,,,F,555630,2884336,East
+556,1,556,E29-BP01-04JAN25,2025-01-04,,NA,male,,,,,,,,,,,,,,,,,,,,adult,217.6,190.5,550993,2806266,C110,,,F,550993,2806266,East
+557,1,557,E29-BP01-11JAN25,2025-01-11,,NA,male,,,,,,,,,,,,,,,,,,,,adult,228.6,200.6,560078,2805736,Model Lands,,,F,560078,2805736,East
+558,1,558,E29-BP02-11JAN25,2025-01-11,,NA,male,,,,,,,,,,,,,,,,,,,,adult,201.9,177.8,560078,2805736,Model Lands,,,F,560078,2805736,East
+559,1,559,E29-BP01-21JAN25,2025-01-21,,NA,male,,,,,,,,,,,,,,,,,,,,adult,305.5,267.9,541248,2814521,Frog Pond,,,F,541248,2814521,East
+560,1,560,E29-BP01-28JAN25,2025-01-28,,NA,female,,,,,,,,,,,,,,,,,,,,adult,219.07,194.3,560748,2807364,Model lands,,,F,560748,2807364,East
+561,1,561,E29-BP02-28JAN25,2025-01-28,,NA,male,,,,,,,,,,,,,,,,,,,,adult,281.9,246.3,559852,2807360,Model lands,,,F,559852,2807360,East
+562,1,562,E29-BP03-28JAN25,2025-01-28,,NA,male,,,,,,,,,,,,,,,,,,,,adult,344.1,303.5,559988,2807364,Model lands,,,F,559988,2807364,East
+563,1,563,E29-BP04-28JAN25,2025-01-28,FEB,2018,male,,,,,,,CSWF Genetics: 2017-2018 Liver and Tissue,C5,"clear bottom tray, 100 spaces",,,,,,,,,,,adult,215,187,560004,2807362,Model lands,,,F,560004,2807362,East
+564,1,564,E29-BP05-28JAN25,2025-01-28,JUL,2018,male,,,,CSWF Genetics: Posterior 2017-2018: Hatchling Duplicates,A3,"clear bottom tray, 100 spaces",NA,NA,NA,CSWF Python Genetics Duplicates: Tissue 2016-2018,I9,"clear bottom tray, 100 spaces",,,,,,,NA,adult,203,177,560022,2807362,Model lands,,,F,560022,2807362,East
+565,1,565,E29-BP06-28JAN25,2025-01-28,,NA,male,,,,,,,,,,,,,,,,,,,,adult,263.3,229.8,560094,2807359,Model lands,,,F,560094,2807359,East
+566,1,566,E29-BP07-28JAN25,2025-01-28,,NA,male,,,,,,,,,,,,,,,,,,,,adult,198.1,171.9,560890,2807367,Model lands,,,F,560890,2807367,East
+567,1,567,E29-BP08-28JAN25,2025-01-28,,NA,male,,,,,,,,,,,,,,,,,,,,adult,269.2,232.9,561825,2807370,Model lands,,,F,561825,2807370,East
+568,1,568,E29-BP01-31JAN25,2025-01-31,,NA,male,,,,,,,,,,,,,,,,,,,,adult,258.3,224.02,559164,2805730,Model lands,,,F,559164,2805730,East
+569,1,569,E29-BP01-07FEB25,2025-02-07,,NA,male,,,,,,,,,,,,,,,,,,,,adult,262.8,229.1,555992,2870588,L33,,,F,555992,2870588,East
+570,1,570,E29-BP02-07FEB25,2025-02-07,,NA,female,,,,,,,,,,,,,,,,,,,,adult,420.8,374.6,555992,2870586,L33,,,F,555992,2870586,East
+571,1,571,E29-BP01-09FEB25,2025-02-09,,NA,male,,,,,,,,,,,,,,,,,,,,adult,209.5,203.7,541884,2811370,Frog Pond,,,F,541884,2811370,East
+572,1,572,E29-BP01-10FEB25,2025-02-10,,NA,male,,,,,,,,,,,,,,,,,,,,adult,267.9,231.6,541990,2802146,L5,,,F,541990,2802146,East
+573,1,573,E29-BP01-17FEB25,2025-02-17,,NA,male,,,,,,,,,,,,,,,,,,,,adult,247.6,240,552197,2850021,Miami Dade,,,F,552197,2850021,East
+574,0,574,E29-BP02-23JUL21,2021-07-23,,NA,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F,,,
+575,0,575,E29-BP01-21DEC21,2021-12-21,,NA,NA,,,,,,,,,,,,,,,,,,,,NA,NA,NA,NA,NA,NA,,,F,,,
+576,1,576,E29-BP02-04NOV24,2024-11-04,,NA,female,,,,,,,,,,,,,,,,,,,,hatchling,45693,76.2,544554,2826402,Rocky Glades,,,F,544554,2826402,East
